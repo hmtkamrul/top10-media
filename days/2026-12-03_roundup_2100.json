@@ -1,0 +1,132 @@
+{
+ "date_bn": "৩ ডিসেম্বর ২০২৬",
+ "edition": "evening",
+ "stories": [
+  {
+   "cat": "intl",
+   "format": "video",
+   "scene": "war",
+   "mood": "tense",
+   "bg_image": "assets/bg_iran_leaders.jpg",
+   "short_bn": "‘যুক্তরাষ্ট্র এই যুদ্ধে এরই মধ্যে হেরে গেছে’",
+   "quote_by": "বিশ্লেষণ: ত্রিতা পার্সি",
+   "points_bn": [
+    "পার্সির মতে, সামরিকভাবে জিততে পারবেন না ট্রাম্প",
+    "অর্থনৈতিক চাপ ব্যয়বহুল, ইরান তাতে আত্মসমর্পণ করবে না",
+    "তাঁর সতর্কতা: পাল্টা উত্তেজনা বাড়াতে পারে ইরান",
+    "জরিপ: ৮০% ডেমোক্র্যাট সমর্থক এখনই যুদ্ধ বন্ধ চান"
+   ],
+   "title_bn": "বিশ্লেষণ: ইরান যুদ্ধে যুক্তরাষ্ট্র এরই মধ্যে হেরে গেছে, মত ত্রিতা পার্সির",
+   "title_en": "Analysis: Trita Parsi says the US has already lost the Iran war",
+   "caption_bn": "মতামত: কুইন্সি ইনস্টিটিউটের নির্বাহী ভাইস প্রেসিডেন্ট ত্রিতা পার্সি এশিয়া টাইমসে প্রকাশিত এক লেখায় বলেছেন, ইরান যুদ্ধে যুক্তরাষ্ট্র এরই মধ্যে হেরে গেছে। তাঁর মতে, ট্রাম্প সামরিকভাবে জিততে পারবেন না, আর অর্থনৈতিক যুদ্ধ অত্যন্ত ব্যয়বহুল হলেও তা ইরানকে আত্মসমর্পণ করাতে পারবে না। এটি লেখকের নিজস্ব বিশ্লেষণ।",
+   "question_bn": "আপনার মতে এই সংঘাতে এখন কে বেশি চাপে: যুক্তরাষ্ট্র, নাকি ইরান?",
+   "source": "Asia Times",
+   "url": "https://asiatimes.com/2026/12/trump-wants-dems-to-defund-iran-war-and-own-defeat-let-it-be/"
+  },
+  {
+   "cat": "bd",
+   "format": "video",
+   "scene": "bridge",
+   "mood": "hopeful",
+   "bg_image": "assets/bg_bangladesh.jpg",
+   "short_bn": "চট্টগ্রামে সরাসরি জাহাজ চালাতে চায় থাইল্যান্ড",
+   "kicker_bn": "রানং থেকে চট্টগ্রাম: নতুন নৌপথের ভাবনা",
+   "points_bn": [
+    "থাই রাষ্ট্রদূত: রানং-চট্টগ্রাম সরাসরি নৌপথে বড় সম্ভাবনা",
+    "মুক্ত বাণিজ্য চুক্তি (এফটিএ) আলোচনাও এগিয়ে নিতে চায় দেশটি",
+    "৪৮ রোগীর হাঁটু ও হিপ প্রতিস্থাপন বিনামূল্যে করবে থাই চিকিৎসক দল",
+    "২০২৭ সালে দুই দেশের কূটনৈতিক সম্পর্কের ৫৫ বছর"
+   ],
+   "title_bn": "বাংলাদেশের সঙ্গে সরাসরি জাহাজ চলাচল ও মুক্ত বাণিজ্য চুক্তিতে আগ্রহী থাইল্যান্ড",
+   "title_en": "Thailand eyes FTA and direct shipping link with Bangladesh",
+   "caption_bn": "থাইল্যান্ডের রাষ্ট্রদূত থিতিপর্ন চিরাসাওয়াদি জানিয়েছেন, বাংলাদেশের সঙ্গে মুক্ত বাণিজ্য চুক্তির আলোচনা এগিয়ে নিতে এবং রানং ও চট্টগ্রাম বন্দরের মধ্যে সরাসরি জাহাজ চলাচল চালু করতে চায় তাঁর দেশ। ঢাকায় থাইল্যান্ডের জাতীয় দিবসের অনুষ্ঠানে তিনি এই আগ্রহের কথা বলেন।",
+   "question_bn": "থাইল্যান্ডের সঙ্গে সরাসরি জাহাজ চললে কোন পণ্যে বেশি লাভ হবে বলে মনে করেন?",
+   "source": "The Business Standard",
+   "url": "https://www.tbsnews.net/foreign-policy/thailand-eyes-fta-direct-shipping-link-bangladesh-1621581"
+  },
+  {
+   "cat": "intl",
+   "scene": "world",
+   "short_bn": "মহাকাশে অস্ত্র পরীক্ষা চালাল চীন",
+   "title_bn": "পৃথিবীর নিম্ন কক্ষপথে চীনের অস্ত্র পরীক্ষার কথা নিশ্চিত করল পেন্টাগন",
+   "title_en": "Pentagon confirms China tested weapon in low-Earth orbit",
+   "source": "Fox News",
+   "url": "https://www.foxnews.com/politics/pentagon-confirms-china-tested-weapon-orbit-warns-beijing-advances-threaten-us-security"
+  },
+  {
+   "cat": "bd",
+   "scene": "economy",
+   "short_bn": "কৃষিতে ১০ কোটি ডলার দিচ্ছে এডিবি",
+   "title_bn": "উচ্চমূল্যের ফসল ও কৃষি ব্যবসায় বাংলাদেশকে ১০ কোটি ডলার ঋণ অনুমোদন এডিবির, উপকৃত হবেন ১ লাখ ৯০ হাজারের বেশি কৃষক",
+   "title_en": "ADB approves 100m for high value crops",
+   "source": "The Business Standard",
+   "url": "https://www.tbsnews.net/economy/adb-approves-100m-boost-high-value-crops-and-agribusiness-bangladesh-1622011"
+  },
+  {
+   "cat": "intl",
+   "format": "video",
+   "scene": "world",
+   "mood": "calm",
+   "bg_image": "assets/bg_kim.jpg",
+   "short_bn": "চীনে রাষ্ট্রীয় সফর সেরে ট্রেনে ফিরলেন কিম",
+   "kicker_bn": "১৯৮২ সালের পর এমন আমন্ত্রণ এই প্রথম",
+   "points_bn": [
+    "উত্তর কোরিয়ার কোনো নেতার প্রথম চীন রাষ্ট্রীয় সফর ১৯৮২-র পর",
+    "বুধবার গভীর রাতে তিয়ানজিনে বিশেষ ট্রেনে ওঠেন কিম, বলছে ইয়োনহাপ",
+    "২০১১ সালে ক্ষমতায় আসার পর এটি তাঁর সপ্তম চীন সফর",
+    "তবে কিমের প্রস্থান এখনো নিশ্চিত করেনি পিয়ংইয়ং বা বেইজিং"
+   ],
+   "title_bn": "প্রথম রাষ্ট্রীয় সফর শেষে চীন ছেড়েছেন কিম জং উন, দক্ষিণ কোরীয় গণমাধ্যমের খবর",
+   "title_en": "Kim Jong Un appears to leave China after first state visit",
+   "caption_bn": "দক্ষিণ কোরিয়ার বার্তা সংস্থা ইয়োনহাপের বরাতে আনাদোলু জানিয়েছে, প্রথম রাষ্ট্রীয় সফর শেষে উত্তর কোরিয়ার নেতা কিম জং উন চীন ছেড়েছেন বলে মনে হচ্ছে। বুধবার গভীর রাতে তিনি তিয়ানজিনে তাঁর বিশেষ ট্রেনে ওঠেন। বেইজিং বা পিয়ংইয়ং এখনো প্রস্থানের কথা নিশ্চিত করেনি।",
+   "question_bn": "চীন-উত্তর কোরিয়ার ঘনিষ্ঠতায় বিশ্ব রাজনীতিতে বড় পরিবর্তন আসবে বলে মনে করেন?",
+   "source": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/asia-pacific/kim-leaves-china-after-wrapping-up-1st-state-visit-report/4146116"
+  },
+  {
+   "cat": "econ",
+   "scene": "economy",
+   "short_bn": "ক্রিপ্টো বাজার থেকে উধাও ৫৫২ বিলিয়ন ডলার",
+   "title_bn": "নভেম্বরে ক্রিপ্টো বাজার হারাল ৫৫২ বিলিয়ন ডলার, বিটকয়েনের দাম কমল প্রায় ২৫ শতাংশ",
+   "title_en": "Crypto market loses 552 billion in November",
+   "source": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/economy/bitcoin-ethereum-shed-quarter-of-their-value-in-november-as-crypto-market-loses-552b/4146467"
+  },
+  {
+   "cat": "tech",
+   "scene": "abstract",
+   "short_bn": "২৮০ কোটি বস্তুর নতুন মহাকাশ-মানচিত্র",
+   "title_bn": "মিল্কিওয়ের সবচেয়ে বিস্তারিত মানচিত্র প্রকাশ: ২৮০ কোটি বস্তুর তথ্য দিল গাইয়া মিশন",
+   "title_en": "ESA Gaia DR4 largest Milky Way map",
+   "source": "Uppsala University",
+   "url": "https://www.uu.se/en/news/2026/2026-12-02-biggest-map-yet-of-the-milky-way"
+  },
+  {
+   "cat": "bd",
+   "scene": "abstract",
+   "short_bn": "ফোর্বস ইন্ডিয়ার তালিকায় বাংলাদেশি প্রতিষ্ঠান",
+   "title_bn": "ফোর্বস ইন্ডিয়ার ডিজিইএমএস ২০২৬ ‘সিলেক্ট ২০০’ তালিকায় বাংলাদেশের অ্যাডটেক প্রতিষ্ঠান অ্যাডফিনিক্স",
+   "title_en": "Adfinix on Forbes India DGEMS list",
+   "source": "The Business Standard",
+   "url": "https://www.tbsnews.net/economy/corporates/bangladeshs-adfinix-earns-place-forbes-india-dgems-2026-select-200-list-1620606"
+  },
+  {
+   "cat": "intl",
+   "scene": "world",
+   "short_bn": "হ্যারি-মেগানের পুলিশি নিরাপত্তার আবেদন নাকচ",
+   "title_bn": "প্রিন্স হ্যারি ও মেগানের বাড়তি পুলিশি নিরাপত্তার অনুরোধ ফিরিয়ে দিল যুক্তরাজ্য সরকার",
+   "title_en": "UK rejects Harry Meghan police protection request",
+   "source": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/europe/uk-government-rejects-prince-harry-meghans-request-for-enhanced-police-protection/4146457"
+  },
+  {
+   "cat": "intl",
+   "scene": "economy",
+   "short_bn": "বিশাল কয়লাখনি বাড়াতে অনুমোদন অস্ট্রেলিয়ার",
+   "title_bn": "পরিবেশ নিয়ে সতর্কতার মধ্যেও ২০৪৫ সাল পর্যন্ত কয়লাখনি সম্প্রসারণ অনুমোদন অস্ট্রেলিয়ায়",
+   "title_en": "Australia approves coal mine expansion",
+   "source": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/asia-pacific/australia-approves-massive-coal-mine-expansion-despite-environmental-warnings/4146461"
+  }
+ ]
+}
