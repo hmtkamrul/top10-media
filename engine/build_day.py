@@ -40,6 +40,7 @@ r.SRC_BN.update({"ICC": "আইসিসি"})
 r.SRC_BN.update({"Newsweek": "নিউজউইক"})
 r.SRC_BN.update({"Asia Times": "এশিয়া টাইমস", "Uppsala University": "উপসালা বিশ্ববিদ্যালয়"})
 r.SRC_BN.update({"Dawn": "ডন", "The Edge Malaysia": "দ্য এজ মালয়েশিয়া", "Daily Times of Bangladesh": "ডেইলি টাইমস অব বাংলাদেশ", "Military Times": "মিলিটারি টাইমস", "Sky Sports": "স্কাই স্পোর্টস", "Yahoo News": "ইয়াহু নিউজ", "NewsLantern": "নিউজল্যান্টার্ন"})
+r.SRC_BN.update({"Africanews": "আফ্রিকানিউজ", "Ukrinform": "ইউক্রিনফর্ম", "Space.com": "স্পেস ডটকম"})
 PAGE = "Top 10 Breaking News"
 FRAMES, FPS, LOOPS = 36, 12, 3        # 3 s loop x 3 = 9 s video
 
