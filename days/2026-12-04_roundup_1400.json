@@ -1,0 +1,97 @@
+{
+"date_bn": "৪ ডিসেম্বর ২০২৬",
+"edition": "noon",
+"stories": [
+{
+"cat": "intl",
+"scene": "abstract",
+"title_bn": "ইতিহাসের সবচেয়ে শক্তিশালী এল নিনো: প্রস্তুত থাকতে বলল জাতিসংঘ",
+"title_en": "Strongest El Nino ever recorded set to peak in Dec-Jan: UN",
+"source": "Dawn",
+"url": "https://www.dawn.com/news/2048760/strongest-el-nino-ever-recorded-set-to-peak-in-dec-jan-un",
+"short_bn": "সবচেয়ে শক্তিশালী এল নিনো আসছে"
+},
+{
+"cat": "bd",
+"scene": "economy",
+"short_bn": "দুধ-মাংস-ডিম রপ্তানি বাড়ল ২১৭%",
+"title_bn": "ছয় মাসে দুধ, মাংস ও ডিমজাত পণ্যের রপ্তানি আয় ২১৭ শতাংশ বেড়ে ১ কোটি ডলার ছাড়াল",
+"title_en": "Dairy meat egg exports surge 217pc",
+"source": "Daily Times of Bangladesh",
+"url": "https://tob.news/bangladeshs-dairy-meat-egg-exports-surge-217pc/"
+},
+{
+"cat": "intl",
+"scene": "war",
+"short_bn": "গাজায় যাচ্ছে ৫০০ আন্তর্জাতিক সেনা",
+"title_bn": "৬০ দিনের মধ্যে গাজায় সর্বোচ্চ ৫০০ সদস্য মোতায়েন করবে আন্তর্জাতিক বাহিনী: মার্কিন জেনারেল",
+"title_en": "Gaza force 500 troops in 60 days",
+"source": "Military Times",
+"url": "https://www.militarytimes.com/news/2026/12/03/us-general-outlines-gaza-peacekeeping-deployment-of-500-troops/"
+},
+{
+"cat": "sports",
+"scene": "football",
+"short_bn": "ইতিহাদে হালান্ডের শততম গোল!",
+"title_bn": "লিডসকে ২-০ গোলে হারাল ম্যানচেস্টার সিটি, হালান্ডের গোলে ইতিহাদে শতকের মাইলফলক",
+"title_en": "Man City 2-0 Leeds Haaland century at Etihad",
+"source": "Sky Sports",
+"url": "https://www.skysports.com/football/manchester-city-vs-leeds-united/report/559571"
+},
+{
+"cat": "bd",
+"scene": "economy",
+"short_bn": "শেয়ার লেনদেন নিষ্পত্তি এক দিনেই",
+"title_bn": "৪ জানুয়ারি থেকে ডিএসইতে এক কর্মদিবসেই শেয়ার ও বিক্রির টাকা পাবেন বিনিয়োগকারীরা",
+"title_en": "Share trades to be settled in one day from Jan",
+"source": "The Daily Star",
+"url": "https://www.thedailystar.net/business/economy/news/share-trades-be-settled-one-day-jan-4338876"
+},
+{
+"cat": "intl",
+"scene": "war",
+"short_bn": "পোল্যান্ডকে ক্রেমলিনের হুঁশিয়ারি",
+"title_bn": "ইউক্রেনের আকাশে রুশ ক্ষেপণাস্ত্র ভূপাতিত করলে পোল্যান্ডকে পাল্টা পদক্ষেপের হুঁশিয়ারি ক্রেমলিনের",
+"title_en": "Kremlin threatens symmetrical actions if Poland shoots down missiles",
+"source": "Kyiv Independent",
+"url": "https://kyivindependent.com/kremlin-threatens-symmetrical-actions-if-poland-shoots-down-russian-missiles-over-ukraine/"
+},
+{
+"cat": "econ",
+"scene": "economy",
+"short_bn": "মাটির নিচে ২০ হাজার কোটি ডলার!",
+"title_bn": "২০ হাজার কোটি ডলারের বেশি মূল্যের বিরল খনিজের নতুন মজুত পাওয়ার কথা জানাল ইন্দোনেশিয়া",
+"title_en": "Indonesia rare earth reserves worth over 200 billion",
+"source": "The Edge Malaysia",
+"url": "https://theedgemalaysia.com/node/828349"
+},
+{
+"cat": "bd",
+"scene": "abstract",
+"short_bn": "একই জমিতে ধান আর সৌরবিদ্যুৎ",
+"title_bn": "সৌর প্যানেলের নিচে ছায়া-সহনশীল ধানে ভালো ফল, ব্র্যাক বিশ্ববিদ্যালয়ের পরীক্ষামূলক গবেষণা",
+"title_en": "Producing rice and solar power on the same land",
+"source": "The Daily Star",
+"url": "https://www.thedailystar.net/business/economy/news/producing-rice-and-solar-power-the-same-land-4338881"
+},
+{
+"cat": "intl",
+"scene": "usa",
+"short_bn": "নোবেল নিয়ে ফের ক্ষুব্ধ ট্রাম্প",
+"title_bn": "নোবেল কমিটির প্রধানের বিদায়ে প্রমাণ হলো শান্তি পুরস্কার রাজনৈতিকভাবে নিয়ন্ত্রিত: ট্রাম্প",
+"title_en": "Trump says Nobel chair ouster shows prize politically controlled",
+"source": "Yahoo News",
+"url": "https://www.yahoo.com/news/articles/trump-says-nobel-chairs-ouster-142729961.html",
+"bg_image": "assets/bg_trump_2.jpg"
+},
+{
+"cat": "tech",
+"scene": "abstract",
+"short_bn": "পৃথিবী ঘেঁষে বৃহস্পতির পথে নাসার যান",
+"title_bn": "পৃথিবীর খুব কাছ দিয়ে ঘুরে বৃহস্পতির চাঁদ ইউরোপার পথে নাসার ইউরোপা ক্লিপার",
+"title_en": "Europa Clipper swings past Earth in gravity assist",
+"source": "NewsLantern",
+"url": "https://newslantern.com/news/26626/2026-12-03/nasa-s-europa-clipper-swings-past-earth-in-gravity-assist-tests-all"
+}
+]
+}
