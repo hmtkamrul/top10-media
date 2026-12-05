@@ -43,6 +43,7 @@ r.SRC_BN.update({"Dawn": "ডন", "The Edge Malaysia": "দ্য এজ মা
 r.SRC_BN.update({"Africanews": "আফ্রিকানিউজ", "Ukrinform": "ইউক্রিনফর্ম", "Space.com": "স্পেস ডটকম"})
 r.SRC_BN.update({"Antara": "আন্তারা নিউজ", "VAVEL": "ভাভেল", "ABC News": "এবিসি নিউজ"})
 r.SRC_BN.update({"The Moscow Times": "দ্য মস্কো টাইমস"})
+r.SRC_BN.update({"Daily Caller": "ডেইলি কলার"})
 PAGE = "Top 10 Breaking News"
 FRAMES, FPS, LOOPS = 36, 12, 3        # 3 s loop x 3 = 9 s video
 
