@@ -1,0 +1,107 @@
+{
+ "date_bn": "৫ ডিসেম্বর ২০২৬",
+ "edition": "noon",
+ "stories": [
+  {
+   "cat": "intl",
+   "format": "video",
+   "scene": "protest",
+   "mood": "tense",
+   "short_bn": "পাপুয়ায় দাঙ্গায় নিহত অন্তত ৬২",
+   "kicker_bn": "ঘরছাড়া ১১ হাজারের বেশি মানুষ",
+   "points_bn": [
+    "ইন্দোনেশিয়ার পুলিশ: দাঙ্গায় নিহত বেড়ে অন্তত ৬২",
+    "সবচেয়ে বেশি ৩৯ জন নিহত ওয়ামেনা শহরে",
+    "আহত ৬৯ জন, ঘরছাড়া ১১ হাজার ১১১ জন",
+    "ছাত্রাবাসে আগুনের ঘটনা থেকে উত্তেজনা ছড়ায় বলে খবর"
+   ],
+   "title_bn": "ইন্দোনেশিয়ার পাপুয়ায় দাঙ্গায় নিহত অন্তত ৬২, ঘরছাড়া ১১ হাজারের বেশি",
+   "title_en": "Papua unrest death toll hits 62 in Indonesia",
+   "caption_bn": "আন্তারা নিউজের খবর অনুযায়ী, ইন্দোনেশিয়ার পাপুয়া অঞ্চলে ২ ডিসেম্বরের দাঙ্গায় নিহতের সংখ্যা বেড়ে অন্তত ৬২ হয়েছে বলে জানিয়েছে পুলিশ। এর মধ্যে ৩৯ জন মারা গেছেন ওয়ামেনায়। ১১ হাজার ১১১ জন ঘরছাড়া হয়েছেন। খবরে বলা হয়, কেন্দারি শহরে পাপুয়ার শিক্ষার্থীদের একটি ছাত্রাবাস পোড়ানোর ঘটনা ঘিরে উত্তেজনা থেকে এই সহিংসতা শুরু হয়।",
+   "question_bn": "এমন সংঘাত থামাতে কোনটা বেশি জরুরি: সংলাপ, নাকি কড়া নিরাপত্তা?",
+   "source": "Antara",
+   "url": "https://en.antaranews.com/news/447423/govt-to-help-repatriate-papua-unrest-victims-as-death-toll-hits-62"
+  },
+  {
+   "cat": "bd",
+   "scene": "abstract",
+   "short_bn": "গরুর ডিজিটাল আইডি নাকের ছাপে",
+   "title_bn": "নাকের ছাপে গরুর ডিজিটাল পরিচয়: ১৮ হাজারের বেশি গবাদিপশু শনাক্ত ও বিমার আওতায় এনেছে দেশি প্রতিষ্ঠান",
+   "title_en": "Cattle to get digital ID through nose prints",
+   "source": "The Business Standard",
+   "url": "https://www.tbsnews.net/bangladesh/cattle-get-digital-id-through-nose-prints-1623356"
+  },
+  {
+   "cat": "intl",
+   "scene": "world",
+   "short_bn": "নেতানিয়াহুকে সরাতে অনড় আইজেনকোট",
+   "title_bn": "ছাড়ের প্রস্তাব দিলেন নেতানিয়াহু, তবু তাঁকে সরানোর দাবিতে অনড় আইজেনকোটের দল",
+   "title_en": "Eisenkot party insists Netanyahu must go",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/4/eisenkots-party-insists-netanyahu-must-go-as-israeli-pm-offers-concessions"
+  },
+  {
+   "cat": "sports",
+   "scene": "cricket",
+   "short_bn": "বাংলাদেশের হার, শান্তর সেঞ্চুরি",
+   "title_bn": "দ্বিতীয় ওয়ানডেতে দক্ষিণ আফ্রিকার কাছে ১২৩ রানে হারল বাংলাদেশ, সেঞ্চুরি করলেন শান্ত",
+   "title_en": "South Africa beat Bangladesh by 123 runs in 2nd ODI",
+   "source": "VAVEL",
+   "url": "https://www.vavel.com/en/cricket/2026/12/04/1281990-south-africa-vs-bangladesh-2nd-odi-cricket-live-proteas-scorecard-wickets-and-updates.html"
+  },
+  {
+   "cat": "intl",
+   "scene": "airport_fire",
+   "short_bn": "রুশ পরমাণু কেন্দ্রে বিস্ফোরণ, নিহত ৫",
+   "title_bn": "রাশিয়ার প্রধান পরমাণু গবেষণা কেন্দ্রের গোলাবারুদ কারখানায় বিস্ফোরণে নিহত অন্তত ৫",
+   "title_en": "Explosion kills 5 at Russian nuclear research center",
+   "source": "The Moscow Times",
+   "url": "https://www.themoscowtimes.com/2026/12/04/explosion-kills-5-at-top-nuclear-research-facility-in-nizhny-novgorod-a812449"
+  },
+  {
+   "cat": "bd",
+   "scene": "bridge",
+   "short_bn": "সৌরবিদ্যুতে ১৭ হাজার একর জমি",
+   "title_bn": "সৌরবিদ্যুতের জন্য ১৭ হাজার একরের বেশি সরকারি জমি চিহ্নিত, সম্ভাবনা ৩-৪ গিগাওয়াট",
+   "title_en": "Over 17,000 acres identified for solar power",
+   "source": "The Business Standard",
+   "url": "https://www.tbsnews.net/economy/energy/giga-solar-power-focus-1623346"
+  },
+  {
+   "cat": "econ",
+   "scene": "usa",
+   "short_bn": "যুক্তরাষ্ট্রে হঠাৎ চাকরি কমল",
+   "title_bn": "নভেম্বরে অপ্রত্যাশিতভাবে ৬ হাজার চাকরি হারাল যুক্তরাষ্ট্রের অর্থনীতি",
+   "title_en": "US economy unexpectedly loses 6,000 jobs",
+   "source": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/economy/us-economy-unexpectedly-loses-6-000-jobs-in-november-as-unemployment-falls-to-4-/4148007"
+  },
+  {
+   "cat": "intl",
+   "scene": "abstract",
+   "short_bn": "তিউনিসিয়া উপকূলে নৌকাডুবি, মৃত ২৩",
+   "title_bn": "তিউনিসিয়া উপকূলে অভিবাসীবাহী নৌকাডুবি: ৪ শিশুসহ ২৩ জনের মরদেহ উদ্ধার",
+   "title_en": "23 migrants including 4 children dead off Tunisia",
+   "source": "The Daily Star",
+   "url": "https://www.thedailystar.net/news/world/news/23-migrants-including-4-children-found-dead-tunisia-4353141"
+  },
+  {
+   "cat": "bd",
+   "scene": "economy",
+   "short_bn": "৩ মাসেই আইপিও অনুমোদনের লক্ষ্য",
+   "title_bn": "প্রস্তাবিত নতুন বিধিতে তিন মাসের মধ্যে আইপিও অনুমোদনের লক্ষ্য বিএসইসির",
+   "title_en": "BSEC targets three-month IPO approval",
+   "source": "The Daily Star",
+   "url": "https://www.thedailystar.net/business/economy/news/bsec-targets-three-month-ipo-approval-deadline-4339731"
+  },
+  {
+   "cat": "tech",
+   "scene": "abstract",
+   "short_bn": "এআই যুগে নতুন এনক্রিপশনের ডাক",
+   "title_bn": "সাইবার ঝুঁকি বাড়ায় নতুন এনক্রিপশন ব্যবস্থায় যেতে মার্কিন আহ্বানে সায় দিল শীর্ষ প্রযুক্তি প্রতিষ্ঠানগুলো",
+   "title_en": "Tech firms back US call to upgrade encryption",
+   "source": "ABC News",
+   "url": "https://abcnews.com/Technology/wireStory/tech-companies-back-us-call-upgrade-encryption-systems-138627025"
+  }
+ ]
+}
