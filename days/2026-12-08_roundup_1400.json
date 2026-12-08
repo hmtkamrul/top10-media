@@ -1,0 +1,110 @@
+{
+ "date_bn": "৮ ডিসেম্বর ২০২৬",
+ "edition": "noon",
+ "stories": [
+  {
+   "cat": "intl",
+   "scene": "usa",
+   "short_bn": "বিদেশ থেকে সেনা সরানোর হুঁশিয়ারি ট্রাম্পের",
+   "title_bn": "সরকার অচল হলে বিদেশে থাকা সেনা সরাতে হবে, হুঁশিয়ারি ট্রাম্পের",
+   "title_en": "Trump warns of troop relocation in shutdown",
+   "source": "SBS News",
+   "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008882730",
+   "bg_image": "assets/bg_trump_2.jpg"
+  },
+  {
+   "cat": "bd",
+   "format": "video",
+   "scene": "economy",
+   "mood": "hopeful",
+   "bg_image": "assets/bg_bangladesh.jpg",
+   "short_bn": "৫২ মাস পর ৮ শতাংশের নিচে মূল্যস্ফীতি",
+   "kicker_bn": "নভেম্বরে নেমে এলো ৭.৯৭ শতাংশে",
+   "points_bn": [
+    "সর্বশেষ ৮% এর নিচে ছিল ২০২২ সালের জুলাইয়ে",
+    "অক্টোবরের ৮.২৭% থেকে কমে ৭.৯৭%",
+    "খাদ্যবহির্ভূত খাতে ৯.৮৯% থেকে ৯.২৬%",
+    "গ্রাম ও শহর, দুই জায়গাতেই কমেছে হার"
+   ],
+   "title_bn": "৫২ মাস পর ৮ শতাংশের নিচে নামল দেশের মূল্যস্ফীতি",
+   "title_en": "Bangladesh inflation eases below 8 percent after 52 months",
+   "caption_bn": "বাংলাদেশ পরিসংখ্যান ব্যুরোর (বিবিএস) হিসাবে নভেম্বরে সার্বিক মূল্যস্ফীতি কমে ৭.৯৭ শতাংশ হয়েছে, অক্টোবরে যা ছিল ৮.২৭ শতাংশ। ৫২ মাস পর হারটি ৮ শতাংশের নিচে নামল। খাদ্যবহির্ভূত মূল্যস্ফীতি কমে ৯.২৬ শতাংশ হলেও খাদ্য মূল্যস্ফীতি সামান্য বেড়ে ৬.৪৪ শতাংশ হয়েছে।",
+   "question_bn": "বাজারে গিয়ে আপনি কি দামের চাপ আগের চেয়ে কম টের পাচ্ছেন?",
+   "source": "The Daily Star",
+   "url": "https://www.thedailystar.net/business/news/inflation-eases-below-8-after-52-months-4354866"
+  },
+  {
+   "cat": "intl",
+   "scene": "war",
+   "short_bn": "আশ্রয়কেন্দ্র গড়তে ফিনল্যান্ডে জেলেনস্কি",
+   "title_bn": "ইউক্রেনের বেসামরিক আশ্রয়কেন্দ্রের অর্থ জোগাড়ে ফিনল্যান্ডের সম্মেলনে জেলেনস্কি",
+   "title_en": "Zelensky visits Finland for civil defence summit",
+   "source": "Reuters",
+   "url": "https://whtc.com/2026/12/07/zelenskiy-to-visit-finland-for-summit-on-ukraines-civilian-defence/"
+  },
+  {
+   "cat": "econ",
+   "scene": "economy",
+   "short_bn": "ভেস্তে গেল টেসলা-স্পেসএক্স একীভূতকরণ",
+   "title_bn": "মূল্য নির্ধারণে মতভেদ: একীভূত হওয়ার আলোচনা বাতিল করল টেসলা ও স্পেসএক্স",
+   "title_en": "Tesla and SpaceX call off merger talks",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-08/spacex-tesla-abandon-merger-elon-musk/107472462"
+  },
+  {
+   "cat": "bd",
+   "scene": "economy",
+   "short_bn": "তুরস্কে রপ্তানি বাড়ল প্রায় ৬৯%",
+   "title_bn": "পাঁচ মাসে তুরস্কে বাংলাদেশের রপ্তানি বেড়েছে প্রায় ৬৯ শতাংশ",
+   "title_en": "Bangladesh exports to Turkey up about 69 percent",
+   "source": "Daily Amar Desh",
+   "url": "https://www.dailyamardesh.com/business/amd1ijhgahzvd"
+  },
+  {
+   "cat": "intl",
+   "scene": "abstract",
+   "short_bn": "গাজায় বৃষ্টিতে বিপর্যস্ত ২ লাখের বেশি মানুষ",
+   "title_bn": "গাজায় ভারী বৃষ্টি-বাতাসে এক লাখের বেশি তাঁবু ক্ষতিগ্রস্ত, বিপাকে ২ লাখ ২০ হাজারের বেশি মানুষ",
+   "title_en": "Gaza camps declared disaster areas after heavy rain",
+   "source": "Reuters",
+   "url": "https://www.businessday.co.za/world/asia/2026-12-07-gaza-camps-declared-disaster-areas-after-heavy-rain/"
+  },
+  {
+   "cat": "sports",
+   "scene": "cricket",
+   "short_bn": "নাঈমের সেঞ্চুরি, তবু ৩ উইকেটে হার",
+   "title_bn": "নাঈমের ১০২ রানের পরও দক্ষিণ আফ্রিকার কাছে ৩ উইকেটে হারল বাংলাদেশ, সিরিজ ৩-০",
+   "title_en": "South Africa beat Bangladesh by 3 wickets in third ODI",
+   "source": "VAVEL",
+   "url": "https://www.vavel.com/en/cricket/2026/12/07/1282611-south-africa-vs-bangladesh-3rd-odi-cricket-live-proteas-scorecard-wickets-and-updates.html",
+   "mood": "sports"
+  },
+  {
+   "cat": "intl",
+   "scene": "abstract",
+   "short_bn": "মেয়ের পোশাক পরে জেল থেকে পালালেন আসামি",
+   "title_bn": "বেলজিয়ামে মেয়ের সঙ্গে পোশাক বদলে কারাগার থেকে পালালেন হত্যা মামলায় দণ্ডিত নারী",
+   "title_en": "Belgian prisoner escapes by posing as her daughter",
+   "source": "ABC News",
+   "url": "https://www.abc.net.au/news/2026-12-08/belgian-woman-escapes-prison-swapped-places-with-daughter/107473710"
+  },
+  {
+   "cat": "bd",
+   "scene": "economy",
+   "short_bn": "বন্ধ মাগুরা টেক্সটাইলে ৫০০ কোটির বিনিয়োগ",
+   "title_bn": "বন্ধ মাগুরা টেক্সটাইল মিল চালুতে ৫০০ কোটি টাকা বিনিয়োগ করবে প্রাণ-আরএফএল",
+   "title_en": "PRAN-RFL to invest Tk 500 crore to revive Magura Textile Mills",
+   "source": "The Daily Star",
+   "url": "https://www.thedailystar.net/business/news/pran-rfl-invest-tk-500-crore-revive-magura-textile-mills-4354911"
+  },
+  {
+   "cat": "intl",
+   "scene": "abstract",
+   "short_bn": "বিজ্ঞানের সেরা ১০-এ গ্লুবল আবিষ্কারক",
+   "title_bn": "নেচার সাময়িকীর ২০২৬ সালের সেরা ১০ বিজ্ঞান-ব্যক্তিত্বের তালিকায় চীনের পদার্থবিদ হুয়াং ইয়ানপিং",
+   "title_en": "Huang Yanping named to Nature's 10",
+   "source": "Xinhua",
+   "url": "https://english.news.cn/20261208/e4703df4114a46748c2c4f565b392c14/c.html"
+  }
+ ]
+}
