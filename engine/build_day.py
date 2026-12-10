@@ -40,6 +40,7 @@ r.SRC_BN.update({"Al Jazeera Centre for Studies": "আল জাজিরা স
 r.SRC_BN.update({"ICC": "আইসিসি"})
 r.SRC_BN.update({"Newsweek": "নিউজউইক"})
 r.SRC_BN.update({"Asia Times": "এশিয়া টাইমস", "Uppsala University": "উপসালা বিশ্ববিদ্যালয়"})
+r.SRC_BN.update({"Foreign Policy": "ফরেন পলিসি", "Times of Israel": "টাইমস অব ইসরায়েল", "10 Things": "টেন থিংস"})
 r.SRC_BN.update({"Dawn": "ডন", "The Edge Malaysia": "দ্য এজ মালয়েশিয়া", "Daily Times of Bangladesh": "ডেইলি টাইমস অব বাংলাদেশ", "Military Times": "মিলিটারি টাইমস", "Sky Sports": "স্কাই স্পোর্টস", "Yahoo News": "ইয়াহু নিউজ", "NewsLantern": "নিউজল্যান্টার্ন"})
 r.SRC_BN.update({"Africanews": "আফ্রিকানিউজ", "Ukrinform": "ইউক্রিনফর্ম", "Space.com": "স্পেস ডটকম"})
 r.SRC_BN.update({"Antara": "আন্তারা নিউজ", "VAVEL": "ভাভেল", "ABC News": "এবিসি নিউজ"})
