@@ -1,0 +1,135 @@
+{
+ "date_bn": "১০ ডিসেম্বর ২০২৬",
+ "edition": "evening",
+ "stories": [
+  {
+   "cat": "intl",
+   "scene": "world",
+   "short_bn": "নেতানিয়াহু যুগের অবসান? আজই ভোট",
+   "title_bn": "নেতানিয়াহুকে সরিয়ে আইজেনকটের নতুন সরকার: ইসরায়েলের পার্লামেন্টে আজ আস্থা ভোট",
+   "title_en": "Israel parliament votes on Eisenkot government to replace Netanyahu",
+   "source": "The National",
+   "url": "https://www.thenationalnews.com/news/mena/2026/12/10/netanyahu-told-to-vacate-knesset-office-as-eisenkot-prepares-to-take-power/"
+  },
+  {
+   "cat": "intl",
+   "format": "video",
+   "scene": "usa",
+   "mood": "calm",
+   "bg_image": "assets/bg_trump_2.jpg",
+   "short_bn": "জেলেনস্কি: ‘বস ট্রাম্প নাকি পুতিন?’",
+   "points_bn": [
+    "পুতিনকে জি-২০-তে ডাকল যুক্তরাষ্ট্র, জেলেনস্কিকে নয়",
+    "‘যুক্তরাষ্ট্র চায় না ইউক্রেন যুদ্ধে জিতুক’",
+    "পাল্টা জবাবে রুবিও: এটা অকৃতজ্ঞ মন্তব্য",
+    "রুবিও: ইউক্রেনের উচিত শুধু কৃতজ্ঞতা জানানো"
+   ],
+   "title_bn": "‘বস কে, ট্রাম্প নাকি পুতিন?’ প্রশ্ন তুললেন জেলেনস্কি, ‘অকৃতজ্ঞ’ বললেন রুবিও",
+   "title_en": "Rubio calls Zelensky ungrateful after he questions who is the boss, Trump or Putin",
+   "caption_bn": "এক সাক্ষাৎকারে ইউক্রেনের প্রেসিডেন্ট ভলোদিমির জেলেনস্কি বলেছেন, যুক্তরাষ্ট্র পুতিনকে জি-২০ সম্মেলনে আমন্ত্রণ জানালেও তাঁকে করেনি; তাঁর প্রশ্ন, বস কে, ট্রাম্প নাকি পুতিন? পলিটিকোকে দেওয়া আরেক সাক্ষাৎকারে তাঁর অভিযোগ, ট্রাম্প প্রশাসন চায় না ইউক্রেন এই যুদ্ধে জিতুক। জবাবে মার্কিন পররাষ্ট্রমন্ত্রী মার্কো রুবিও একে ‘অকৃতজ্ঞ’ মন্তব্য বলেছেন। তাঁর দাবি, ইউক্রেনকে সবচেয়ে বেশি সহায়তা দিয়েছে যুক্তরাষ্ট্রই।",
+   "question_bn": "আপনার কী মনে হয়, জেলেনস্কির অভিযোগ কি ঠিক? হ্যাঁ, নাকি না?",
+   "source": "Meduza",
+   "url": "https://meduza.io/en/news/2026/12/10/rubio-says-zelensky-should-only-show-appreciation-and-gratitude-after-ukrainian-president-says-trump-administration-doesn-t-want-kyiv-to-win-the-war"
+  },
+  {
+   "cat": "bd",
+   "format": "video",
+   "scene": "economy",
+   "mood": "hopeful",
+   "bg_image": "assets/bg_bangladesh.jpg",
+   "short_bn": "বাংলাদেশে আসতে পারে ৬২০ কোটি ডলার",
+   "kicker_bn": "জাপানি বিনিয়োগে ২ লাখ চাকরির সম্ভাবনা",
+   "points_bn": [
+    "৫ বছরে ১ লাখ কোটি ইয়েন বিনিয়োগের প্রক্ষেপণ",
+    "জেট্রো: এটা বাস্তবসম্মত, তবে নিশ্চিত নয়",
+    "দেশে এখন আছে ৩৪০-৩৫০টি জাপানি প্রতিষ্ঠান",
+    "৯৮% বাংলাদেশি পণ্য জাপানে ঢোকে শুল্ক ছাড়াই"
+   ],
+   "title_bn": "৫ বছরে বাংলাদেশে ৬২০ কোটি ডলার বিনিয়োগ করতে পারেন জাপানি ব্যবসায়ীরা",
+   "title_en": "Japanese businesses eye one trillion yen investment in Bangladesh",
+   "caption_bn": "জাপানের বাণিজ্য সংস্থা জেট্রোর বাংলাদেশ প্রতিনিধি কাজুইকি কাতাওকা দ্য ডেইলি স্টারকে বলেছেন, আগামী পাঁচ বছরে বাংলাদেশে ১ লাখ কোটি ইয়েন (প্রায় ৬২০ কোটি ডলার) জাপানি বেসরকারি বিনিয়োগ আসতে পারে। তাঁর মতে, এটি বাস্তবসম্মত প্রক্ষেপণ, তবে নিশ্চিত প্রতিশ্রুতি নয়; বাস্তবায়ন নির্ভর করবে ব্যবসার পরিবেশের ওপর। দুই দেশের যৌথ বিবৃতিতে প্রায় ২ লাখ কর্মসংস্থানের সম্ভাবনার কথাও বলা হয়েছে।",
+   "question_bn": "জাপানি বিনিয়োগ কোন খাতে এলে সবচেয়ে ভালো হবে বলে মনে করেন?",
+   "source": "The Daily Star",
+   "url": "https://www.thedailystar.net/business/economy/news/japanese-businesses-eye-1tn-yen-investment-bangladesh-4356051"
+  },
+  {
+   "cat": "intl",
+   "format": "video",
+   "scene": "war",
+   "mood": "calm",
+   "bg_image": "assets/bg_iran_hormuz_war.jpg",
+   "short_bn": "‘মধ্যপ্রাচ্যে অনির্দিষ্টকাল আটকা যুক্তরাষ্ট্র’",
+   "quote_by": "বিশ্লেষণ: রব গাইস্ট পিনফোল্ড",
+   "points_bn": [
+    "ইরান যুদ্ধে খরচ অন্তত ৪ হাজার ৭০০ কোটি ডলার",
+    "যুদ্ধ চালানোর পক্ষে মাত্র ৩০% আমেরিকান",
+    "মিত্রদের রক্ষায় অক্ষমতা ফাঁস করেছে এই যুদ্ধ",
+    "ইরান এখন আগের চেয়েও বেশি আক্রমণাত্মক"
+   ],
+   "title_bn": "ইরান যুদ্ধের ব্যর্থতায় মধ্যপ্রাচ্যে আরও গভীরে আটকা যাচ্ছে যুক্তরাষ্ট্র: বিশ্লেষণ",
+   "title_en": "Analysis: the US is stuck in the Middle East indefinitely",
+   "caption_bn": "বিশ্লেষণ (মতামত): ফরেন পলিসি সাময়িকীতে কিংস কলেজ লন্ডনের আন্তর্জাতিক নিরাপত্তার প্রভাষক রব গাইস্ট পিনফোল্ড লিখেছেন, ইরান যুদ্ধের ব্যর্থতা যুক্তরাষ্ট্রকে মধ্যপ্রাচ্যে আরও গভীরে জড়িয়ে ফেলবে। তাঁর হিসাবে, মার্কিন করদাতাদের খরচ অন্তত ৪ হাজার ৭০০ কোটি ডলার এবং তা বাড়ছে। তিনি মনে করেন, এই সংঘাত দেখিয়ে দিয়েছে ওয়াশিংটন মিত্রদের রক্ষা বা প্রতিদ্বন্দ্বীদের ঠেকাতে পারছে না।",
+   "question_bn": "আমেরিকা কি মধ্যপ্রাচ্য থেকে সহজে বেরোতে পারবে? হ্যাঁ, নাকি না?",
+   "source": "Foreign Policy",
+   "url": "https://foreignpolicy.com/2026/12/07/trump-gulf-iran-middle-east-strategy-stuck"
+  },
+  {
+   "cat": "bd",
+   "scene": "bridge",
+   "short_bn": "থার্ড টার্মিনাল চালু ১৬ ডিসেম্বর",
+   "title_bn": "১৬ ডিসেম্বর চালু হচ্ছে শাহজালালের থার্ড টার্মিনাল, প্রথম ফ্লাইট যাবে মালয়েশিয়ায়",
+   "title_en": "Third terminal at Dhaka airport to start operations with Biman flight to Malaysia",
+   "source": "The Star",
+   "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/09/third-terminal-at-dhaka-airport-to-start-operations-with-biman-flight-to-malaysia",
+   "bg_image": "assets/bg_dhaka.jpg"
+  },
+  {
+   "cat": "intl",
+   "scene": "war",
+   "short_bn": "ড্রোন হামলা থেকে বাঁচলেন প্রেসিডেন্ট",
+   "title_bn": "কলম্বিয়ার প্রেসিডেন্টের হেলিকপ্টার লক্ষ্য করে ড্রোন হামলার অভিযোগ, নিহত এক নারী",
+   "title_en": "One killed in drone attack that Colombian president says targeted him",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him"
+  },
+  {
+   "cat": "intl",
+   "scene": "abstract",
+   "short_bn": "২০২৭ হতে পারে সবচেয়ে উষ্ণ বছর",
+   "title_bn": "২০২৭ সাল ইতিহাসের সবচেয়ে উষ্ণ বছর হওয়ার খুবই সম্ভাবনা, জানাল ব্রিটিশ আবহাওয়া দপ্তর",
+   "title_en": "2027 very likely to be hottest on record, says UK weather agency",
+   "source": "AFP",
+   "url": "https://arabnews.com/world/2027-very-likely-to-be-hottest-on-record-uk-weather-agency-3015925"
+  },
+  {
+   "cat": "bd",
+   "scene": "world",
+   "short_bn": "ঢাকা থেকে সরাসরি পেনাং ও জোহর",
+   "title_bn": "ঢাকা থেকে মালয়েশিয়ার পেনাং ও জোহর বাহরুতে সরাসরি ফ্লাইট চালু করছে ইউএস-বাংলা",
+   "title_en": "US-Bangla to launch flights to Penang and Johor Bahru",
+   "source": "Prothom Alo",
+   "url": "https://en.prothomalo.com/bangladesh/mvvcqsmpog",
+   "motifs": [
+    "plane"
+   ]
+  },
+  {
+   "cat": "sports",
+   "scene": "football",
+   "short_bn": "অ্যানফিল্ডে লিভারপুলকে হারাল পোর্তো",
+   "title_bn": "৮৯ মিনিটের গোলে অ্যানফিল্ডে লিভারপুলকে ২-১ ব্যবধানে হারাল পোর্তো",
+   "title_en": "Porto rally to stun Liverpool 2-1",
+   "source": "AFP",
+   "url": "https://www.aljazeera.com/sports/2026/12/9/porto-rally-to-stun-liverpool-in-2-1-champions-league-comeback-win"
+  },
+  {
+   "cat": "intl",
+   "scene": "abstract",
+   "short_bn": "ডায়ানার পোশাকের দাম ৭২ লাখ ডলার",
+   "title_bn": "নিলামে রেকর্ড: প্রিন্সেস ডায়ানার ‘রিভেঞ্জ ড্রেস’ বিক্রি হলো প্রায় ৭২ লাখ ডলারে",
+   "title_en": "Princess Diana's revenge dress sells for record at auction",
+   "source": "HOLA!",
+   "url": "https://www.hola.com/us/royals/20261209939966/kim-kardashian-prince-harry-princess-diana-72m-record-breaking-revenge-dress/"
+  }
+ ]
+}
