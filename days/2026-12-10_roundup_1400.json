@@ -1,0 +1,113 @@
+{
+ "date_bn": "১০ ডিসেম্বর ২০২৬",
+ "edition": "noon",
+ "stories": [
+  {
+   "cat": "sports",
+   "format": "video",
+   "scene": "football",
+   "mood": "sports",
+   "short_bn": "আর্সেনালের মাঠে রিয়ালের ৪-২ ঝড়",
+   "kicker_bn": "প্রথমার্ধেই ৬ গোল! মেসিকে ছাড়ালেন এমবাপ্পে",
+   "points_bn": [
+    "৯০ সেকেন্ড না পেরোতেই গোল এমবাপ্পের",
+    "২৮ বছরের আগে সবচেয়ে বেশি গোল: ৭৮টি",
+    "জোড়া গোল এমবাপ্পের, দিওমঁদে ও বেলিংহামের ১টি",
+    "সরাসরি শেষ ষোলোয় রিয়াল মাদ্রিদ"
+   ],
+   "title_bn": "আর্সেনালকে ৪-২ গোলে হারাল রিয়াল, চ্যাম্পিয়নস লিগে মেসির রেকর্ড ভাঙলেন এমবাপ্পে",
+   "title_en": "Mbappe breaks Messi's Champions League record as Real Madrid beat Arsenal",
+   "caption_bn": "বুধবার রাতে লন্ডনের এমিরেটস স্টেডিয়ামে আর্সেনালকে ৪-২ গোলে হারিয়েছে রিয়াল মাদ্রিদ। ছয়টি গোলই হয়েছে প্রথমার্ধে। রিয়ালের হয়ে এমবাপ্পে দুটি, দিওমঁদে ও বেলিংহাম একটি করে গোল করেন; আর্সেনালের গোল দুটি ওডেগার্ড ও ইয়োকেরেসের। চ্যাম্পিয়নস লিগে এমবাপ্পের ৭৮ গোল এখন ২৮তম জন্মদিনের আগে কোনো খেলোয়াড়ের সর্বোচ্চ, যা ছাড়িয়ে গেছে মেসির রেকর্ড। এই জয়ে সরাসরি শেষ ষোলো নিশ্চিত করেছে রিয়াল।",
+   "question_bn": "এবারের চ্যাম্পিয়নস লিগ কে জিতবে: রিয়াল, বার্সা, নাকি অন্য কেউ?",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/sports/2026/12/9/mbappe-breaks-messis-champions-league-record-as-real-madrid-beat-arsenal"
+  },
+  {
+   "cat": "intl",
+   "scene": "war",
+   "short_bn": "বড়দিনের আগে বন্দি বিনিময়ের চেষ্টা",
+   "title_bn": "ইউক্রেনের দুই অঞ্চলে রাশিয়ার বড় হামলা, বড়দিনের আগে বন্দি বিনিময় চান মার্কিন মধ্যস্থতাকারীরা",
+   "title_en": "Russia hammers two Ukrainian regions as US mediators seek prisoner swap by Christmas",
+   "source": "Associated Press",
+   "url": "https://www.clickondetroit.com/news/world/2026/12/09/russia-hammers-2-ukrainian-regions-as-us-mediators-seek-a-prisoner-swap-by-christmas/"
+  },
+  {
+   "cat": "bd",
+   "scene": "economy",
+   "short_bn": "ওষুধ রপ্তানি বেড়েছে ৩৯ শতাংশ",
+   "title_bn": "পাঁচ মাসে বাংলাদেশের ওষুধ রপ্তানি ৩৯ শতাংশ বেড়ে ১৩ কোটি ২৭ লাখ ডলার",
+   "title_en": "Bangladesh pharma industry expands footprint in Latin America and Africa",
+   "source": "The Daily Star",
+   "url": "https://www.thedailystar.net/business/economy/news/pharma-industry-expands-footprint-latin-america-africa-4357096",
+   "bg_image": "assets/bg_bangladesh.jpg"
+  },
+  {
+   "cat": "intl",
+   "scene": "usa",
+   "short_bn": "শাটডাউন ঠেকাতে বিল পাস প্রতিনিধি পরিষদে",
+   "title_bn": "সরকার অচল হওয়া ঠেকাতে ৩৪৪-৭৪ ভোটে অর্থায়ন বিল পাস করল মার্কিন প্রতিনিধি পরিষদ",
+   "title_en": "US House passes short-term funding bill to avoid shutdown",
+   "source": "Associated Press",
+   "url": "https://federalnewsnetwork.com/congress/2026/12/the-house-passes-a-short-term-government-funding-bill-to-avoid-a-looming-shutdown/"
+  },
+  {
+   "cat": "intl",
+   "scene": "abstract",
+   "short_bn": "জাপানে বাতিল ১১০টির বেশি ফ্লাইট",
+   "title_bn": "সিস্টেম বিভ্রাটে জাপান এয়ারলাইনসের ১১০টির বেশি ফ্লাইট বাতিল, ভোগান্তিতে প্রায় ১৫ হাজার যাত্রী",
+   "title_en": "Japan's top airlines cancel flights after system malfunction",
+   "source": "Reuters",
+   "url": "https://www.timeslive.co.za/news/world/2026-12-09-japans-top-airlines-cancel-flights-after-system-malfunction/",
+   "motifs": [
+    "plane"
+   ]
+  },
+  {
+   "cat": "bd",
+   "scene": "world",
+   "short_bn": "ইইউর সঙ্গে মুক্ত বাণিজ্য আলোচনা শুরু",
+   "title_bn": "১৫ ডিসেম্বর ঢাকায় শুরু হচ্ছে ইউরোপীয় ইউনিয়নের সঙ্গে মুক্ত বাণিজ্য চুক্তির প্রাথমিক বৈঠক",
+   "title_en": "Bangladesh FTA talks with EU begin on December 15",
+   "source": "The Daily Star",
+   "url": "https://www.thedailystar.net/business/economy/news/fta-talks-eu-begin-dec-15-4357101",
+   "bg_image": "assets/bg_dhaka.jpg"
+  },
+  {
+   "cat": "intl",
+   "scene": "war",
+   "short_bn": "গাজায় হামলায় শিশুসহ নিহত ৩",
+   "title_bn": "গাজায় ইসরায়েলি হামলায় এক শিশুসহ তিনজন নিহত, ঝড়ে ক্ষতিগ্রস্ত এক লাখ ২০ হাজারের বেশি তাঁবু",
+   "title_en": "Child among three killed in Israeli attacks on Gaza",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/9/israeli-drone-attack-kills-two-in-gaza-as-storm-floods-displacement-camps"
+  },
+  {
+   "cat": "sports",
+   "scene": "football",
+   "short_bn": "৩৪ বছরেই অবসরে এরিকসেন",
+   "title_bn": "মাঠে দ্বিতীয়বার হৃদ্‌যন্ত্রের সমস্যার পর ৩৪ বছর বয়সে অবসর নিলেন ডেনমার্কের ক্রিস্টিয়ান এরিকসেন",
+   "title_en": "Christian Eriksen ends career at 34 after second on-field heart issue",
+   "source": "Associated Press",
+   "url": "https://www.foxsports.com/articles/soccer/denmark-soccer-great-christian-eriksen-ends-career-at-34-after-second-onfield-heart-issue"
+  },
+  {
+   "cat": "bd",
+   "scene": "economy",
+   "short_bn": "স্টার্টআপে অন্তত ১০ লাখ ডলার",
+   "title_bn": "দেশের স্টার্টআপে অন্তত ১০ লাখ ডলার বিনিয়োগের অঙ্গীকার করল বিএসআইসি",
+   "title_en": "BSIC commits 1 million dollars to invest in Bangladesh startups",
+   "source": "The Daily Star",
+   "url": "https://www.thedailystar.net/business/organisation-news/press-releases/news/bsic-commits-1m-invest-bangladesh-startups-4357396",
+   "bg_image": "assets/bg_bangladesh.jpg"
+  },
+  {
+   "cat": "econ",
+   "scene": "abstract",
+   "short_bn": "৪০০ কর্মী ছাঁটাই করছে স্পটিফাই",
+   "title_bn": "পুনর্গঠনের অংশ হিসেবে প্রায় ৪০০ কর্মী ছাঁটাই করছে স্পটিফাই",
+   "title_en": "Spotify to lay off 400 employees, more cuts possible in 2027",
+   "source": "AFP",
+   "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/09/spotify-to-lay-off-400-employees-more-cuts-possible-in-2027/"
+  }
+ ]
+}
