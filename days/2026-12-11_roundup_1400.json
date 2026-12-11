@@ -1,0 +1,118 @@
+{
+ "date_bn": "১১ ডিসেম্বর ২০২৬",
+ "edition": "noon",
+ "stories": [
+  {
+   "cat": "intl",
+   "format": "video",
+   "scene": "world",
+   "short_bn": "ক্ষমতা হারালেন নেতানিয়াহু",
+   "kicker_bn": "১১ আরব এমপির ‘বিরত’ ভোটেই খেলা ঘুরল",
+   "points_bn": [
+    "১৯ বছর ক্ষমতায় থাকা নেতা এখন বিরোধী দলে",
+    "৫৮-৫০ ভোটে আস্থা পেল নতুন সরকার",
+    "নতুন প্রধানমন্ত্রী সাবেক সেনাপ্রধান আইজেনকট",
+    "নেতানিয়াহুর ঘোষণা: আবার ক্ষমতায় ফিরবেন"
+   ],
+   "title_bn": "ইসরায়েলে নেতানিয়াহুর বিদায়, নতুন প্রধানমন্ত্রী গাদি আইজেনকট",
+   "title_en": "Gadi Eisenkot becomes Israel's new prime minister, replacing Netanyahu",
+   "caption_bn": "ইসরায়েলের পার্লামেন্ট নেসেটে ৫৮-৫০ ভোটে আস্থা পেয়েছে সাবেক সেনাপ্রধান গাদি আইজেনকটের নতুন সরকার। আরব দলগুলোর জোট জয়েন্ট লিস্টের ১১ সদস্য ভোটদানে বিরত থাকায় নিরঙ্কুশ সংখ্যাগরিষ্ঠতা ছাড়াই ক্ষমতা নিতে পেরেছেন তিনি। মোট ১৯ বছর ক্ষমতায় থাকা বেনিয়ামিন নেতানিয়াহু এখন বিরোধী দলে। তিনি আবার ক্ষমতায় ফেরার ঘোষণা দিয়েছেন।",
+   "question_bn": "নতুন সরকার এলে গাজার পরিস্থিতি বদলাবে বলে মনে করেন? হ্যাঁ, নাকি না?",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
+  },
+  {
+   "cat": "intl",
+   "format": "video",
+   "scene": "war",
+   "short_bn": "সহায়তা বন্ধে কয়েক মাসেই যুদ্ধ শেষ: পুতিন",
+   "title_bn": "‘পশ্চিমারা সহায়তা বন্ধ করলে কয়েক মাসেই যুদ্ধ শেষ হবে’, বার্ষিক সংবাদ সম্মেলনে বললেন পুতিন",
+   "title_en": "Putin sticks to Ukraine war demands as Russians ask when it will end",
+   "source": "The Nation",
+   "url": "https://www.nation.com.pk/11-Dec-2026/putin-sticks-ukraine-war-demands-russians-ask-will-end",
+   "bg_image": "assets/bg_putin_1.jpg"
+  },
+  {
+   "cat": "bd",
+   "format": "video",
+   "scene": "bridge",
+   "short_bn": "দোহাজারী রেলে ৪,৩২৬ কোটির কাজ",
+   "title_bn": "চট্টগ্রাম-দোহাজারী রেললাইন ডুয়েলগেজ করতে ৪ হাজার ৩২৬ কোটি টাকার দুই চুক্তি",
+   "title_en": "Tk 4,326cr deals signed to convert Chattogram-Dohazari rail line into dual gauge",
+   "source": "The Daily Star",
+   "url": "https://www.thedailystar.net/news/transport/news/tk-4326cr-deals-signed-convert-chattogram-dohazari-rail-line-dual-gauge-4357721"
+  },
+  {
+   "cat": "econ",
+   "format": "video",
+   "scene": "usa",
+   "short_bn": "চীনের সঙ্গে বাণিজ্য-বিরতি বাড়াবেন ট্রাম্প",
+   "title_bn": "চীনের সঙ্গে বাণিজ্যযুদ্ধের বিরতি বাড়ানো হবে, জানালেন ট্রাম্প",
+   "title_en": "Trump says US will extend trade truce with China",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china",
+   "bg_image": "assets/bg_trump_2.jpg"
+  },
+  {
+   "cat": "bd",
+   "format": "video",
+   "scene": "economy",
+   "short_bn": "বর্জ্য থেকে আসবে ১৬৩ মেগাওয়াট বিদ্যুৎ",
+   "title_bn": "ঢাকার বর্জ্য থেকে ১৬৩ মেগাওয়াট বিদ্যুৎ: প্রায় ১১ হাজার কোটি টাকা বিনিয়োগ করবে দুই চীনা প্রতিষ্ঠান",
+   "title_en": "Two Chinese firms to invest Tk 11,000cr in Dhaka waste-to-power projects",
+   "source": "Daily Waadaa",
+   "url": "https://www.dailywaadaa.com/bangladesh/2026/12/10/two-chinese-firms-to-invest-tk-11000cr-taka-in-dhaka-waste-to-power-projects"
+  },
+  {
+   "cat": "sports",
+   "format": "video",
+   "scene": "cricket",
+   "short_bn": "তানজিদের সেঞ্চুরি, তবু হার বাংলাদেশের",
+   "title_bn": "তানজিদের প্রথম টি-টোয়েন্টি সেঞ্চুরির পরও দক্ষিণ আফ্রিকার কাছে ৭ উইকেটে হারল বাংলাদেশ",
+   "title_en": "South Africa beat Bangladesh by 7 wickets in first T20 despite Tanzid century",
+   "source": "ABC News",
+   "url": "https://abcnews.com/Sports/wireStory/hermann-brevis-hit-half-centuries-south-africa-beats-138830137",
+   "mood": "sports"
+  },
+  {
+   "cat": "intl",
+   "format": "video",
+   "scene": "world",
+   "short_bn": "দ. কোরিয়ায় প্রধান বিচারপতি অভিশংসিত",
+   "title_bn": "দক্ষিণ কোরিয়ার ইতিহাসে প্রথমবার প্রধান বিচারপতিকে অভিশংসন করল পার্লামেন্ট",
+   "title_en": "South Korea parliament votes to impeach Supreme Court chief justice",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/10/south-korea-parliament-votes-to-impeach-supreme-court-chief-justice"
+  },
+  {
+   "cat": "bd",
+   "format": "video",
+   "scene": "economy",
+   "short_bn": "চীনে ২০০ কোটি ডলার রপ্তানির প্রস্তাব",
+   "title_bn": "চীনের বাজারে ২০০ কোটি ডলার রপ্তানির লক্ষ্য ঠিক করার প্রস্তাব দিল বাংলাদেশ-চীন চেম্বার",
+   "title_en": "BCCCI proposes 2 billion dollar export target for China market",
+   "source": "The Business Standard",
+   "url": "https://www.tbsnews.net/economy/industry/bccci-proposes-2bn-export-target-bangladeshs-china-market-1629621"
+  },
+  {
+   "cat": "tech",
+   "format": "video",
+   "scene": "abstract",
+   "short_bn": "৬টি নতুন পরমাণু চুল্লি বানাবে ফ্রান্স",
+   "title_bn": "ছয়টি নতুন পরমাণু চুল্লি নির্মাণে চূড়ান্ত বিনিয়োগ সিদ্ধান্ত নিল ফ্রান্সের ইডিএফ",
+   "title_en": "EDF authorises final investment decision for six EPR2 reactors",
+   "source": "EDF",
+   "url": "https://www.globenewswire.com/news-release/2026/12/10/3419528/0/en/edf-the-edf-board-of-directors-authorises-the-final-investment-decision-for-the-first-6-reactors-of-the-epr2-programme-and-the-launch-of-studies-for-8-additional-reactors.html"
+  },
+  {
+   "cat": "intl",
+   "format": "video",
+   "scene": "world",
+   "short_bn": "স্টকহোম ও অসলোতে নোবেল পুরস্কার প্রদান",
+   "title_bn": "স্টকহোম ও অসলোতে ২০২৬ সালের নোবেল পুরস্কার তুলে দেওয়া হলো, শান্তিতে পেলেন নাভি পিল্লাই",
+   "title_en": "2026 Nobel laureates receive awards in Stockholm and Oslo",
+   "source": "News.az",
+   "url": "https://news.az/news/2026-nobel-laureates-receive-awards-in-stockholm-and-oslo"
+  }
+ ]
+}

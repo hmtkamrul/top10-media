@@ -31,6 +31,7 @@ r.SRC_BN.update({"Insurance Journal": "ইনস্যুরেন্স জা�
 r.SRC_BN.update({"Textile Today": "টেক্সটাইল টুডে"})
 r.SRC_BN.update({"Roll Call": "রোল কল"})
 r.SRC_BN.update({"bdnews24": "বিডিনিউজ২৪"})
+r.SRC_BN.update({"Daily Waadaa": "ডেইলি ওয়াদা", "EDF": "ইডিএফ"})
 r.SRC_BN.update({"Meduza": "মেদুজা", "Daily Waadaa": "ডেইলি ওয়াদা", "Liverpool FC": "লিভারপুল এফসি", "The Standard": "দ্য স্ট্যান্ডার্ড"})
 r.SRC_BN.update({"beIN Sports": "বিইন স্পোর্টস"})
 r.SRC_BN.update({"EA WorldView": "ইএ ওয়ার্ল্ডভিউ"})
