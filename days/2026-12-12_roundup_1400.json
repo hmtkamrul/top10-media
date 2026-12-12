@@ -1,0 +1,118 @@
+{
+ "date_bn": "১২ ডিসেম্বর ২০২৬",
+ "edition": "noon",
+ "stories": [
+  {
+   "cat": "intl",
+   "format": "video",
+   "scene": "world",
+   "mood": "calm",
+   "short_bn": "ইউক্রেনে যুদ্ধবিরতিতে রাজি পুতিন",
+   "kicker_bn": "ঘরে ফিরবেন ৩,৪০৪ যুদ্ধবন্দি!",
+   "points_bn": [
+    "দুই দেশ ১,৭০২ জন করে বন্দি বিনিময় করবে",
+    "ট্রাম্পের সঙ্গে ৪৫ মিনিটের ফোনালাপের পর ঘোষণা",
+    "বিরতি ৩১ ডিসেম্বর-২ জানুয়ারি ও ৬-৮ জানুয়ারি",
+    "জেলেনস্কি বলেছেন, ইউক্রেন এতে সমর্থন দিচ্ছে"
+   ],
+   "title_bn": "ট্রাম্পের ফোনের পর ইউক্রেনে ছুটির যুদ্ধবিরতিতে রাজি পুতিন, সমর্থন জেলেনস্কিরও",
+   "title_en": "Putin and Zelenskyy support Trump's holiday ceasefire proposal for Ukraine",
+   "caption_bn": "মার্কিন প্রেসিডেন্ট ডোনাল্ড ট্রাম্প জানিয়েছেন, নতুন বছর ও অর্থোডক্স বড়দিন ঘিরে দুটি সাময়িক যুদ্ধবিরতিতে রাজি হয়েছেন পুতিন; মস্কোও তা নিশ্চিত করেছে। বিরতি হবে ৩১ ডিসেম্বর থেকে ২ জানুয়ারি এবং ৬ থেকে ৮ জানুয়ারি। ট্রাম্প ২৪-২৬ ডিসেম্বরও বিরতি চেয়েছেন, যা এখনো বিবেচনায় আছে। জেলেনস্কি বলেছেন, ইউক্রেন প্রস্তাবটি সমর্থন করে। দুই দেশের ৩,৪০৪ যুদ্ধবন্দি বিনিময়ও হওয়ার কথা।",
+   "question_bn": "এই সাময়িক বিরতি থেকে কি স্থায়ী শান্তি আসবে? হ্যাঁ, নাকি না?",
+   "bg_image": "assets/bg_putin_1.jpg",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire"
+  },
+  {
+   "cat": "intl",
+   "format": "video",
+   "scene": "abstract",
+   "short_bn": "মালদ্বীপে জাতীয় দুর্যোগ ঘোষণা",
+   "title_bn": "ঘূর্ণিঝড় কানির আঘাতে মালদ্বীপে জাতীয় দুর্যোগ ঘোষণা করলেন প্রেসিডেন্ট মুইজ্জু",
+   "title_en": "Maldives declares national disaster after Cyclone Kani",
+   "source": "OnlineKhabar",
+   "url": "https://english.onlinekhabar.com/maldives-declares-national-disaster-as-rare-twin-cyclones-cause-widespread-damage.html"
+  },
+  {
+   "cat": "sports",
+   "format": "video",
+   "scene": "cricket",
+   "short_bn": "বাংলাদেশের সমতার লড়াই আজ",
+   "title_bn": "সিরিজে সমতা ফেরাতে আজ রাত ১০টায় দক্ষিণ আফ্রিকার বিপক্ষে দ্বিতীয় টি-টোয়েন্টিতে নামছে বাংলাদেশ",
+   "title_en": "Bangladesh look to level T20 series against South Africa tonight",
+   "source": "NewsBytes",
+   "url": "https://www.newsbytesapp.com/news/sports/sa-vs-ban-2nd-t20i-preview-and-stats/story",
+   "mood": "sports"
+  },
+  {
+   "cat": "intl",
+   "format": "video",
+   "scene": "war",
+   "short_bn": "গাজা-পশ্চিম তীরে ফের হামলা",
+   "title_bn": "ইসরায়েলের নতুন সরকারের শুরুতেই গাজা ও পশ্চিম তীরে হামলায় নিহত অন্তত ৩",
+   "title_en": "Israel attacks Gaza and West Bank as Eisenkot takes power",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/11/israel-launches-deadly-attacks-in-gaza-west-bank-as-eisenkot-takes-power"
+  },
+  {
+   "cat": "econ",
+   "format": "video",
+   "scene": "economy",
+   "short_bn": "তেলের দাম কমল ৬ শতাংশ",
+   "title_bn": "বিশ্ববাজারে ব্রেন্ট তেলের দাম ৬ শতাংশ কমে ব্যারেলে ৮৪.৭৭ ডলার",
+   "title_en": "Brent crude falls 6% to $84.77 a barrel",
+   "source": "Associated Press",
+   "url": "https://ksat.com/business/2026/12/11/asian-shares-sink-after-inflation-report-sends-us-stocks-tumbling"
+  },
+  {
+   "cat": "bd",
+   "format": "video",
+   "scene": "economy",
+   "short_bn": "ইনভেস্ট বাংলাদেশে ৪ উদ্যোক্তা",
+   "title_bn": "বিনিয়োগ সংস্থা ইনভেস্ট বাংলাদেশের বোর্ডে যুক্ত হলেন চার শীর্ষ শিল্পোদ্যোক্তা",
+   "title_en": "Four business leaders join Invest Bangladesh board",
+   "source": "The Daily Star",
+   "url": "https://www.thedailystar.net/business/economy/news/invest-bangladesh-board-gets-four-business-heavyweights-4357981"
+  },
+  {
+   "cat": "intl",
+   "format": "video",
+   "scene": "protest",
+   "short_bn": "ফ্রান্সে আরও বড় বিক্ষোভের ডাক",
+   "title_bn": "বড়দিনের ছুটির শুরুতে ১৯ ডিসেম্বর ফ্রান্সজুড়ে হাজারের বেশি বিক্ষোভ কর্মসূচি",
+   "title_en": "More than 1,000 demonstrations planned across France on December 19",
+   "source": "The Local France",
+   "url": "https://www.thelocal.fr/20261211/protests-what-to-expect-in-france-the-weekend-before-christmas"
+  },
+  {
+   "cat": "tech",
+   "format": "video",
+   "scene": "abstract",
+   "short_bn": "বুধের কক্ষপথে জোড়া যান",
+   "title_bn": "প্রথমবার বুধ গ্রহকে ঘিরে একসঙ্গে ঘুরছে দুটি মহাকাশযান",
+   "title_en": "BepiColombo's two probes orbit Mercury at once",
+   "source": "Universe Magazine",
+   "url": "https://universemagazine.com/en/bepicolombo-probes-successfully-separated-in-mercurys-orbit"
+  },
+  {
+   "cat": "bd",
+   "format": "video",
+   "scene": "economy",
+   "short_bn": "চাকরি মেলায় ২ হাজার কর্মসংস্থান",
+   "title_bn": "চট্টগ্রামের চাকরি মেলায় প্রায় ২ হাজার মানুষের কর্মসংস্থান",
+   "title_en": "Chattogram job fair finds work for around 2,000 people",
+   "source": "The Business Standard",
+   "url": "https://www.tbsnews.net/economy/economic-recovery-needs-time-and-partnership-khosru-1630261"
+  },
+  {
+   "cat": "econ",
+   "format": "video",
+   "scene": "economy",
+   "short_bn": "কোরিয়ার শেয়ারবাজারে বড় ধস",
+   "title_bn": "দক্ষিণ কোরিয়ার প্রধান শেয়ারসূচক কসপি এক দিনে ৫ শতাংশের বেশি পড়ল",
+   "title_en": "South Korea's Kospi falls more than 5%",
+   "source": "SBS News",
+   "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008889600"
+  }
+ ]
+}
