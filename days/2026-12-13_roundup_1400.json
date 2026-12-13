@@ -1,0 +1,119 @@
+{
+ "date_bn": "১৩ ডিসেম্বর ২০২৬",
+ "edition": "noon",
+ "stories": [
+  {
+   "cat": "intl",
+   "format": "video",
+   "scene": "abstract",
+   "motifs": [
+    "smoke"
+   ],
+   "mood": "tense",
+   "short_bn": "বিস্ফোরণে কাঁপল বেলগ্রেড, আহত ১,৭০০+",
+   "kicker_bn": "ধাক্কা ধরা পড়ল ২.৮ মাত্রার ভূকম্পন হিসেবে!",
+   "points_bn": [
+    "বারিচ এলাকার বিস্ফোরক কারখানায় বিস্ফোরণ",
+    "এখন পর্যন্ত অন্তত ১১ জনের মৃত্যু",
+    "পুরো বসতি খালি করার নির্দেশ দেওয়া হয়",
+    "নাশকতার আশঙ্কা উড়িয়ে দিচ্ছে না সরকার"
+   ],
+   "title_bn": "সার্বিয়ার বিস্ফোরক কারখানায় ভয়াবহ বিস্ফোরণ: নিহত ১১, আহত ১,৭০০-এর বেশি",
+   "title_en": "11 dead, over 1,700 injured in blast at Serbian explosives factory near Belgrade",
+   "caption_bn": "সার্বিয়ার রাজধানী বেলগ্রেডের উপকণ্ঠে বারিচে রাষ্ট্রায়ত্ত প্রভা ইস্ক্রা বিস্ফোরক কারখানায় শনিবার ভোরে একের পর এক বিস্ফোরণ ঘটে। দেশটির কর্মকর্তাদের হিসাবে, অন্তত ১১ জন নিহত ও ১,৭০০-এর বেশি মানুষ আহত হয়েছেন। আবার বিস্ফোরণের ঝুঁকিতে পুরো বসতি খালি করতে বলা হয়। কারণ এখনো জানা যায়নি; ভারপ্রাপ্ত প্রতিরক্ষামন্ত্রী বলেছেন, নাশকতাসহ কোনো সম্ভাবনাই তাঁরা বাদ দিচ্ছেন না। তিন দিনের শোক ঘোষণা করেছে সরকার।",
+   "question_bn": "বসতির পাশে বিস্ফোরক কারখানা থাকা উচিত বলে মনে করেন? হ্যাঁ, নাকি না?",
+   "source": "ABC News",
+   "url": "https://abcnews.com/International/huge-blast-reported-serbian-explosives-factory-belgrade/story?id=138867932"
+  },
+  {
+   "cat": "intl",
+   "format": "video",
+   "scene": "war",
+   "short_bn": "গাজায় হামলা, বাঁচল গর্ভের শিশু",
+   "title_bn": "গাজায় ইসরায়েলি হামলায় অন্তত ৫ জন নিহত, মায়ের মৃত্যুর পরও বাঁচানো হলো গর্ভের শিশুকে",
+   "title_en": "Pregnant woman and husband among five killed in Israeli attacks on Gaza",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/12/pregnant-woman-and-husband-among-five-killed-in-israeli-attacks-on-gaza"
+  },
+  {
+   "cat": "sports",
+   "format": "video",
+   "scene": "cricket",
+   "short_bn": "বৃষ্টিতে ভেসে গেল টাইগারদের ম্যাচ",
+   "title_bn": "ফেরেইরার ঝড়ো সেঞ্চুরির পর বৃষ্টিতে ভেসে গেল বাংলাদেশ-দক্ষিণ আফ্রিকা দ্বিতীয় টি-টোয়েন্টি",
+   "title_en": "Ferreira century before rain washes out South Africa v Bangladesh second T20I",
+   "source": "ESPN",
+   "url": "https://www.espn.com/cricket/series/24484/report/1525668/south-africa-vs-bangladesh-2nd-t20i-24484"
+  },
+  {
+   "cat": "intl",
+   "format": "video",
+   "scene": "world",
+   "short_bn": "পদত্যাগ করলেন বেলজিয়ামের প্রধানমন্ত্রী",
+   "title_bn": "পদত্যাগ করলেন বেলজিয়ামের প্রধানমন্ত্রী বার্ট ডি ভেভার, অনিশ্চয়তায় ইইউর বাজেট",
+   "title_en": "Belgian Prime Minister resigns, adding to risk of EU budget paralysis",
+   "source": "Kyiv Independent",
+   "url": "https://kyivindependent.com/belgian-prime-minister-resigns-adding-to-risk-of-eu-budget-paralysis-ukraine-support-in-2027/"
+  },
+  {
+   "cat": "bd",
+   "format": "video",
+   "scene": "economy",
+   "short_bn": "নিজস্ব নকশায় এগোচ্ছে দেশি পোশাক",
+   "title_bn": "নিজস্ব নকশা ও প্রযুক্তিতে ভর করে দামি পোশাকের বাজারে এগোচ্ছে ফকির ফ্যাশন",
+   "title_en": "Fakir Fashion moves upmarket with design, technology",
+   "source": "The Daily Star",
+   "url": "https://www.thedailystar.net/24th-bangladesh-business-awards/news/fakir-fashion-moves-upmarket-design-technology-4359226"
+  },
+  {
+   "cat": "intl",
+   "format": "video",
+   "scene": "war",
+   "short_bn": "রুশ মিসাইল যন্ত্রাংশ কারখানায় হামলা",
+   "title_bn": "ইস্কান্দার ক্ষেপণাস্ত্রের যন্ত্রাংশ তৈরির রুশ কারখানায় হামলার দাবি ইউক্রেনের",
+   "title_en": "Ukraine strikes Russian plant producing Iskander missile components, General Staff says",
+   "source": "Kyiv Independent",
+   "url": "https://kyivindependent.com/ukraine-reportedly-strikes-russian-chemical-semiconductor-plants-in-attack-on-several-regions/"
+  },
+  {
+   "cat": "bd",
+   "format": "video",
+   "scene": "abstract",
+   "short_bn": "আবার চালু স্বাস্থ্য বাতায়ন ১৬২৬৩",
+   "title_bn": "প্রায় এক মাস পর আবার চালু হলো জাতীয় স্বাস্থ্য সেবা হটলাইন স্বাস্থ্য বাতায়ন ১৬২৬৩",
+   "title_en": "Shastho Batayan back in service",
+   "source": "The Daily Star",
+   "url": "https://www.thedailystar.net/news/bangladesh/news/shastho-batayan-back-service-4358211"
+  },
+  {
+   "cat": "intl",
+   "format": "video",
+   "scene": "protest",
+   "short_bn": "চ্যানেল বন্ধের দাবিতে উত্তাল প্যারিস",
+   "title_bn": "ফ্রান্সে সিনিউজ চ্যানেলের সম্প্রচার বন্ধের দাবিতে প্যারিসে হাজারো মানুষের বিক্ষোভ",
+   "title_en": "Thousands march in Paris against CNews broadcaster",
+   "source": "AFP",
+   "url": "https://actu.orange.fr/economie/quot-pas-de-frequence-pour-la-haine-quot-plusieurs-milliers-de-manifestants-contre-cnews-CNT000002ugFy7.html"
+  },
+  {
+   "cat": "bd",
+   "format": "video",
+   "scene": "economy",
+   "short_bn": "সরিষার বাম্পার ফলনের আশা",
+   "title_bn": "কিশোরগঞ্জের তাড়াইলে লক্ষ্যমাত্রা ছাড়িয়ে সরিষার আবাদ, বাম্পার ফলনের আশা",
+   "title_en": "Bumper mustard yield expected in Tarail",
+   "source": "Dinajpur TV",
+   "url": "https://www.dinajpurtv.com/agricultural-news/45028"
+  },
+  {
+   "cat": "intl",
+   "format": "video",
+   "scene": "abstract",
+   "short_bn": "গ্রহাণু থেকে নমুনা তুলল চীন",
+   "title_bn": "গ্রহাণু থেকে নমুনা সংগ্রহ করল চীনের মহাকাশযান তিয়ানওয়েন-২",
+   "title_en": "Chinese probe collects sample from rocky asteroid",
+   "source": "Universe Today",
+   "url": "https://www.universetoday.com/articles/chinese-probe-collects-sample-from-rocky-asteroid-so-whats-next"
+  }
+ ]
+}
