@@ -1,0 +1,129 @@
+{
+ "date_bn": "১৩ ডিসেম্বর ২০২৬",
+ "edition": "evening",
+ "stories": [
+  {
+   "cat": "intl",
+   "format": "video",
+   "scene": "war",
+   "short_bn": "বাসে রুশ হামলা, ইউক্রেনে নিহত অন্তত ২৫",
+   "kicker_bn": "জেলেনস্কি: ‘একেবারে উন্মাদ হামলা’",
+   "points_bn": [
+    "শুধু একটি সিটি বাসেই প্রাণ গেল ২০ জনের",
+    "আরেকটি মিনিবাসে হামলায় নিহত ৫ জন",
+    "জেলেনস্কি: জেনেশুনেই বাসে হামলা করা হয়েছে",
+    "হামলার দিনই ঘোষণা এল ছুটির যুদ্ধবিরতির"
+   ],
+   "title_bn": "ইউক্রেনের জাপোরিঝঝিয়ায় দুই বাসে রুশ হামলা, নিহত অন্তত ২৫",
+   "title_en": "Russia kills at least 25 in Ukraine bus strikes as holiday truce is announced",
+   "caption_bn": "ইউক্রেনের জাপোরিঝঝিয়া শহরে শুক্রবার দুটি বাসে রুশ হামলায় অন্তত ২৫ জন নিহত হয়েছেন। আঞ্চলিক গভর্নরের হিসাবে, একটি সিটি বাসে ২০ জন ও একটি মিনিবাসে ৫ জন মারা যান। প্রেসিডেন্ট জেলেনস্কি একে ‘ইচ্ছাকৃত’ হামলা বলেছেন। একই দিনে বড়দিন ও নববর্ষ ঘিরে সাময়িক যুদ্ধবিরতির ঘোষণা আসে।",
+   "question_bn": "ছুটির এই যুদ্ধবিরতি কি টিকবে বলে মনে করেন? হ্যাঁ, নাকি না?",
+   "source": "AFP",
+   "url": "https://www.malaymail.com/news/world/2026/12/12/russia-kills-25-in-ukraine-bus-strikes-as-putin-agrees-to-holiday-truce/246892"
+  },
+  {
+   "cat": "intl",
+   "scene": "world",
+   "short_bn": "মিয়ামিতে জড়ো হচ্ছেন জি-২০ নেতারা",
+   "title_bn": "যুক্তরাষ্ট্রের মিয়ামিতে জি-২০ সম্মেলনে আসছেন প্রায় ৩৫ দেশের নেতা ও প্রতিনিধি",
+   "title_en": "World leaders arrive in Miami for G20 summit",
+   "source": "The Guardian",
+   "url": "https://www.inkl.com/news/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump"
+  },
+  {
+   "cat": "bd",
+   "format": "video",
+   "scene": "economy",
+   "bg_image": "assets/bg_bangladesh.jpg",
+   "mood": "hopeful",
+   "short_bn": "সাতক্ষীরার মাটির টালি পেল জিআই স্বীকৃতি",
+   "kicker_bn": "এক গ্রামের টালি গেছে ইউরোপেও!",
+   "points_bn": [
+    "ইতালি, জার্মানি, যুক্তরাজ্যসহ ৬ দেশে গেছে এই টালি",
+    "তৈরি হয় কলারোয়ার মুরারীকাটি গ্রামে",
+    "৭ ডিসেম্বর মিলল চূড়ান্ত জিআই নিবন্ধন",
+    "উৎপাদকেরা চান বিদেশি ক্রেতার সঙ্গে সরাসরি যোগাযোগ"
+   ],
+   "title_bn": "ভৌগোলিক নির্দেশক (জিআই) স্বীকৃতি পেল সাতক্ষীরার মাটির টালি",
+   "title_en": "Satkhira clay tiles get GI recognition",
+   "caption_bn": "সাতক্ষীরার কলারোয়া উপজেলার মুরারীকাটি গ্রামের মাটির টালি ভৌগোলিক নির্দেশক (জিআই) পণ্যের স্বীকৃতি পেয়েছে। পেটেন্ট, শিল্প-নকশা ও ট্রেডমার্কস অধিদপ্তর ৭ ডিসেম্বর চূড়ান্ত নিবন্ধন দেয়। এই টালি আগে ইতালি, জার্মানি, যুক্তরাজ্য, দক্ষিণ আফ্রিকা, সংযুক্ত আরব আমিরাত ও মালয়েশিয়ায় রপ্তানি হয়েছে। উৎপাদকেরা এখন বিদেশি ক্রেতার সঙ্গে সরাসরি যোগাযোগের সুযোগ চান।",
+   "question_bn": "আপনার জেলার কোন পণ্যটি জিআই স্বীকৃতি পাওয়া উচিত?",
+   "source": "BSS",
+   "url": "https://www.bssnews.net/others/456255"
+  },
+  {
+   "cat": "intl",
+   "scene": "protest",
+   "short_bn": "ইসরায়েলে পাল্টাপাল্টি সমাবেশ",
+   "title_bn": "ইসরায়েলে আইজেনকটের নতুন সরকারের পক্ষে-বিপক্ষে পাল্টাপাল্টি সমাবেশ, গ্রেপ্তার ২৪",
+   "title_en": "Israelis hold rival rallies for and against Eisenkot's new government",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/13/israelis-hold-rival-rallies-for-and-against-eisenkots-new-government"
+  },
+  {
+   "cat": "bd",
+   "scene": "abstract",
+   "short_bn": "মহাকাশ প্রতিযোগিতায় দ্বিতীয় মোহিনীর দল",
+   "title_bn": "আন্তর্জাতিক মহাকাশ প্রতিযোগিতায় দ্বিতীয় হলো বাগেরহাটের মোহিনী রানার নেতৃত্বাধীন দল",
+   "title_en": "Bagerhat's Mohini leads team to 2nd place in international space contest",
+   "source": "BSS",
+   "url": "https://www.bssnews.net/others/456331"
+  },
+  {
+   "cat": "intl",
+   "format": "video",
+   "scene": "war",
+   "bg_image": "assets/bg_iran_hormuz_war.jpg",
+   "short_bn": "‘জয়ের কোনো বাস্তব সংজ্ঞাই নেই’",
+   "quote_by": "বিশ্লেষণ: ব্র্যান্ডন ওয়াইকার্ট",
+   "points_bn": [
+    "৯৬ ঘণ্টার পরিকল্পনার যুদ্ধ ৯ মাসেও শেষ হয়নি",
+    "আকাশ প্রতিরক্ষা ক্ষেপণাস্ত্রের মজুতে বড় টান",
+    "টানা অভিযানে চাপে মার্কিন যুদ্ধজাহাজ ও নাবিকেরা",
+    "লেখকের মতে, সামনে যুক্তরাষ্ট্রের কৌশলগত পরাজয়"
+   ],
+   "title_bn": "ইরান যুদ্ধে কৌশলগত পরাজয়ের দিকে যুক্তরাষ্ট্র: বিশ্লেষণ",
+   "title_en": "Analysis: the Iran war was meant to last 96 hours; months on, the US is still defining victory",
+   "caption_bn": "বিশ্লেষণ (মতামত): ন্যাশনাল সিকিউরিটি জার্নালের সিনিয়র জাতীয় নিরাপত্তা সম্পাদক ব্র্যান্ডন ওয়াইকার্ট লিখেছেন, ৯৬ ঘণ্টার বিমান অভিযান হিসেবে পরিকল্পিত যুদ্ধটির এখনো জয়ের কোনো বাস্তবসম্মত সংজ্ঞা নেই। তাঁর মতে, যুক্তরাষ্ট্রের আকাশ প্রতিরক্ষা ক্ষেপণাস্ত্রের মজুত কমে গেছে, নৌবাহিনীর জাহাজ ও নাবিকেরা চাপে আছেন, আর এই পথ কৌশলগত পরাজয়ের দিকে যাচ্ছে।",
+   "question_bn": "আমেরিকা কি এই যুদ্ধে হেরে যাচ্ছে বলে মনে করেন? হ্যাঁ, নাকি না?",
+   "source": "National Security Journal",
+   "url": "https://nationalsecurityjournal.org/trump-cant-walk-this-back-the-iran-war-was-supposed-to-last-96-hours-and-9-months-later-his-military-is-still-defining-victory/"
+  },
+  {
+   "cat": "intl",
+   "scene": "abstract",
+   "short_bn": "হাইতিতে হাজারো মানুষ সরিয়ে নেওয়া হচ্ছে",
+   "title_bn": "গ্যাং সহিংসতার মধ্যে হাইতির রাজধানীর কাছের শহর থেকে হাজারো মানুষকে সরিয়ে নেওয়া হলো",
+   "title_en": "Thousands evacuated from a city near Haiti's capital",
+   "source": "The Independent",
+   "url": "https://www.inkl.com/news/thousands-evacuated-from-a-city-near-haitis-capital-as-international-forces-battle-local-gangs"
+  },
+  {
+   "cat": "bd",
+   "scene": "economy",
+   "short_bn": "সৌরবিদ্যুতে চলবে ১৭ হাজার গভীর নলকূপ",
+   "title_bn": "বরেন্দ্র অঞ্চলের ১৭ হাজার গভীর নলকূপ সৌরবিদ্যুতে আনার পরিকল্পনা বিএমডিএর",
+   "title_en": "BMDA plans to bring 17,000 deep tube wells under solar power",
+   "source": "BSS",
+   "url": "https://www.bssnews.net/others/456322"
+  },
+  {
+   "cat": "intl",
+   "scene": "airport_fire",
+   "short_bn": "সোমালিয়ায় হেলিকপ্টার বিধ্বস্ত, নিহত ১৩",
+   "title_bn": "সোমালিয়ায় সেনাবাহিনীর হেলিকপ্টার বিধ্বস্ত হয়ে আরোহী ১৩ জনের সবাই নিহত",
+   "title_en": "Somali army helicopter crash kills all 13 on board",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/12/somali-military-helicopter-crash-kills-13"
+  },
+  {
+   "cat": "bd",
+   "scene": "abstract",
+   "short_bn": "তিস্তার চরে ১৫০ শিশুর আলোর পাঠশালা",
+   "title_bn": "তিস্তার চরে ১৫০ শিশুকে পড়াচ্ছে লালমনি বিদ্যাপীঠ, বাল্যবিবাহ না দেওয়ার অঙ্গীকার ৮০০ পরিবারের",
+   "title_en": "Lalmoni Vidyapith lights up education for Teesta char children",
+   "source": "BSS",
+   "url": "https://www.bssnews.net/others/456342"
+  }
+ ]
+}

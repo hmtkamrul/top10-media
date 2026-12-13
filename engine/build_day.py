@@ -55,6 +55,8 @@ r.SRC_BN.update({"NASA": "নাসা", "Morning Star": "মর্নিং স
 r.SRC_BN.update({"Deccan Herald": "ডেকান হেরাল্ড", "Mothership": "মাদারশিপ", "Bangladesh Post": "বাংলাদেশ পোস্ট"})
 r.SRC_BN.update({"NewsBytes": "নিউজবাইটস", "OnlineKhabar": "অনলাইনখবর", "Universe Magazine": "ইউনিভার্স ম্যাগাজিন"})
 r.SRC_BN.update({"World Today Journal": "ওয়ার্ল্ড টুডে জার্নাল"})
+r.SRC_BN.update({"National Security Journal": "ন্যাশনাল সিকিউরিটি জার্নাল"})
+r.SRC_BN.update({"The Guardian": "দ্য গার্ডিয়ান", "The Independent": "দ্য ইনডিপেনডেন্ট"})
 PAGE = "Top 10 Breaking News"
 FRAMES, FPS, LOOPS = 36, 12, 3        # 3 s loop x 3 = 9 s video
 
