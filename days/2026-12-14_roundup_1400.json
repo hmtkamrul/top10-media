@@ -1,0 +1,120 @@
+{
+ "date_bn": "১৪ ডিসেম্বর ২০২৬",
+ "edition": "noon",
+ "stories": [
+  {
+   "cat": "intl",
+   "format": "video",
+   "scene": "abstract",
+   "motifs": [
+    "smoke"
+   ],
+   "mood": "tense",
+   "short_bn": "চীনে ভোররাতের ভূমিকম্পে নিহত ৩৯",
+   "kicker_bn": "ধসে পড়া ঘরের নিচে আটকা ৪১ জন!",
+   "points_bn": [
+    "গানসুতে ধসে পড়া ঘরে আটকা ৪১ জন",
+    "আহত ৮৮ জন, গানসু প্রদেশের হিসাবে",
+    "ভোর ৫টা ১৩ মিনিটে ৫.৮ মাত্রার কম্পন",
+    "উদ্ধারে নেমেছেন হাজারের বেশি কর্মী"
+   ],
+   "title_bn": "চীনের উত্তর-পশ্চিমে ৫.৮ মাত্রার ভূমিকম্প: নিহত অন্তত ৩৯, আটকা ৪১",
+   "title_en": "Earthquake in northwest China kills 39, trapping dozens",
+   "caption_bn": "চীনের গানসু প্রদেশের পাহাড়ি গ্রামাঞ্চলে সোমবার ভোরে ৫.৮ মাত্রার ভূমিকম্প হয়েছে। এতে অন্তত ৩৯ জন নিহত হয়েছেন, এর মধ্যে গানসুতে ৩৭ ও পাশের নিংশিয়ায় ২ জন। গানসুতে ৮৮ জন আহত এবং ৪১ জন ধসে পড়া ঘরের নিচে আটকা আছেন। ভূমিধসে কিছু গ্রামীণ সড়ক বন্ধ হয়ে গেছে। প্রেসিডেন্ট শি জিনপিং সর্বাত্মক উদ্ধার অভিযানের নির্দেশ দিয়েছেন।",
+   "question_bn": "আপনার এলাকার ভবনগুলো কি ভূমিকম্প সামলাতে পারবে বলে মনে করেন? হ্যাঁ, নাকি না?",
+   "source": "Reuters",
+   "url": "https://kfgo.com/2026/12/13/earthquake-in-northwest-china-kills-39-trapping-dozens/"
+  },
+  {
+   "cat": "intl",
+   "format": "video",
+   "scene": "world",
+   "short_bn": "জি-২০তে পুতিন আসবেন ভিডিওতে",
+   "title_bn": "মিয়ামির জি-২০ সম্মেলনে ভিডিওতে যোগ দেবেন পুতিন, আমন্ত্রণ পাননি জেলেনস্কি",
+   "title_en": "Putin to join G20 by video as Zelenskyy slams Ukraine's exclusion",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions"
+  },
+  {
+   "cat": "bd",
+   "format": "video",
+   "scene": "economy",
+   "short_bn": "৫১২ কোটির তিন আইপিওতে সায়",
+   "title_bn": "দীর্ঘ খরা কাটিয়ে ৫১২ কোটি টাকার তিনটি আইপিওতে সায় দিল ডিএসই",
+   "title_en": "DSE clears Tk 512cr IPOs, ending two-year drought",
+   "source": "The Daily Star",
+   "url": "https://www.thedailystar.net/business/economy/news/dse-clears-tk-512cr-ipos-ending-two-year-drought-4360156"
+  },
+  {
+   "cat": "intl",
+   "format": "video",
+   "scene": "abstract",
+   "short_bn": "জার্মানিতে বাস দুর্ঘটনা, নিহত ২",
+   "title_bn": "তুষারের মধ্যে জার্মানিতে মহাসড়ক থেকে ছিটকে পড়ল যাত্রীবাহী বাস, নিহত অন্তত ২, আহত ২০",
+   "title_en": "At least two killed, 20 injured as Flixbus veers off motorway in Germany",
+   "source": "Kyiv Independent",
+   "url": "https://kyivindependent.com/3-ukrainians-on-board-bus-that-suffered-deadly-crash-in-germany-officials-say/"
+  },
+  {
+   "cat": "bd",
+   "format": "video",
+   "scene": "economy",
+   "short_bn": "আইসক্রিমে স্কয়ার, বিনিয়োগ হাজার কোটি",
+   "title_bn": "আইসক্রিমের বাজারে আসছে স্কয়ার: প্রায় ১ হাজার কোটি টাকা বিনিয়োগ, ৪ হাজার পর্যন্ত কর্মসংস্থানের আশা",
+   "title_en": "Square set to enter Tk 3,000 crore ice cream market",
+   "source": "The Daily Star",
+   "url": "https://www.thedailystar.net/business/economy/news/square-set-take-scoop-over-tk-3000cr-ice-cream-market-4359156"
+  },
+  {
+   "cat": "sports",
+   "format": "video",
+   "scene": "cricket",
+   "short_bn": "বৃষ্টিতে শেষ, সিরিজ প্রোটিয়াদের",
+   "title_bn": "শেষ টি-টোয়েন্টিও ভেসে গেল বৃষ্টিতে, বাংলাদেশের বিপক্ষে ১-০ ব্যবধানে সিরিজ দক্ষিণ আফ্রিকার",
+   "title_en": "South Africa wins T20 series against Bangladesh after another washout",
+   "source": "Associated Press",
+   "url": "https://abcnews.com/Sports/wireStory/south-africa-wins-t20-cricket-series-bangladesh-after-138891891",
+   "mood": "sports"
+  },
+  {
+   "cat": "intl",
+   "format": "video",
+   "scene": "war",
+   "short_bn": "‘সারমাত’ এখন দায়িত্বে: পুতিন",
+   "title_bn": "রাশিয়ার সবচেয়ে শক্তিশালী আন্তমহাদেশীয় ক্ষেপণাস্ত্র ‘সারমাত’ যুদ্ধ-দায়িত্বে, দাবি পুতিনের",
+   "title_en": "Russia's most powerful missile Sarmat enters active service, Putin claims",
+   "source": "Kyiv Independent",
+   "url": "https://kyivindependent.com/russias-most-powerful-missile-sarmat-enters-active-service-putin-claims/"
+  },
+  {
+   "cat": "bd",
+   "format": "video",
+   "scene": "bridge",
+   "short_bn": "৫৬ নৌঘাটে পন্টুন বসানোর উদ্যোগ",
+   "title_bn": "প্রত্যন্ত ৫৬টি নৌঘাটে পন্টুন বসাতে ৪০৫ কোটি টাকার প্রকল্প প্রস্তাব",
+   "title_en": "Govt to install pontoons at 56 remote river terminals",
+   "source": "BSS",
+   "url": "https://www.bssnews.net/news-flash/456258"
+  },
+  {
+   "cat": "intl",
+   "format": "video",
+   "scene": "abstract",
+   "short_bn": "৮ দিন পর ধরা পড়ল পালানো বাঘ",
+   "title_bn": "আট দিনের তল্লাশির পর চেন্নাইয়ে ধরা পড়ল উদ্ধারকেন্দ্র থেকে পালানো বাঘ",
+   "title_en": "Escaped tiger captured in India after eight-day search",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/13/escaped-tiger-captured-in-india-after-eight-day-search"
+  },
+  {
+   "cat": "bd",
+   "format": "video",
+   "scene": "abstract",
+   "short_bn": "সেন্টমার্টিনে শুরু পরিচ্ছন্নতা অভিযান",
+   "title_bn": "প্রবাল দ্বীপ বাঁচাতে সেন্টমার্টিনে বর্জ্য পরিষ্কারের অভিযান",
+   "title_en": "Cleanup campaign launched in Saint Martin's Island",
+   "source": "BSS",
+   "url": "https://www.bssnews.net/tourism/456295"
+  }
+ ]
+}
