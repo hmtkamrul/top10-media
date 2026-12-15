@@ -1,0 +1,108 @@
+{
+ "date_bn": "১৫ ডিসেম্বর ২০২৬",
+ "edition": "noon",
+ "stories": [
+  {
+   "cat": "intl",
+   "scene": "world",
+   "short_bn": "জি-২০ তে পুতিনের নতুন শর্ত",
+   "title_bn": "জি-২০ সম্মেলনে ভিডিওতে ভাষণ দিয়ে ইউক্রেনে শান্তিচুক্তির নতুন শর্ত দিলেন পুতিন",
+   "title_en": "Putin sets new peace condition at G20",
+   "source": "Kyiv Independent",
+   "url": "https://kyivindependent.com/putin-sets-new-peace-deal-condition-as-he-questions-ukraines-leadership-legitimacy/",
+   "bg_image": "assets/bg_putin_1.jpg"
+  },
+  {
+   "cat": "bd",
+   "scene": "bridge",
+   "short_bn": "লাকসাম-চট্টগ্রাম রেলে বড় প্রকল্প",
+   "title_bn": "লাকসাম-চট্টগ্রাম ১৩১ কিলোমিটার রেলপথ ডুয়েলগেজ করতে ১৪ হাজার ২২০ কোটি টাকার প্রকল্প উঠছে একনেকে",
+   "title_en": "Tk 14,219 crore Laksam-Chattogram dual gauge project at ECNEC",
+   "source": "BSS",
+   "url": "https://www.bssnews.net/others/456734"
+  },
+  {
+   "cat": "intl",
+   "format": "video",
+   "scene": "world",
+   "mood": "tense",
+   "short_bn": "ব্রিটেনের জ্বালানি খাতে রুশ সাইবার হামলা!",
+   "kicker_bn": "অভিযোগের তির রুশ গোয়েন্দা সংস্থার দিকে",
+   "points_bn": [
+    "‘প্রায় নিশ্চিত’, হামলা রাশিয়ার এফএসবির",
+    "হামলা হয় গত জুনে, প্রভাব ছিল সীমিত",
+    "এফএসবির ‘সেন্টার ১৬’-এর ওপর নিষেধাজ্ঞা",
+    "‘এমন হামলা সহ্য করব না’: প্রধানমন্ত্রী বার্নহ্যাম"
+   ],
+   "title_bn": "জ্বালানি খাতে সাইবার হামলার জন্য রাশিয়াকে অভিযুক্ত করল যুক্তরাজ্য",
+   "title_en": "UK accuses Russia of cyberattack on energy sector",
+   "caption_bn": "যুক্তরাজ্য বলছে, গত জুনে তাদের জ্বালানি খাতের একটি প্রতিষ্ঠানে সাইবার হামলা চালিয়েছিল রাশিয়ার গোয়েন্দা সংস্থা এফএসবি, এটি ‘প্রায় নিশ্চিত’। হামলার প্রভাব ছিল সীমিত, জ্বালানি সরবরাহ হুমকিতে পড়েনি। লন্ডন এফএসবির ‘সেন্টার ১৬’ ইউনিটের ওপর নিষেধাজ্ঞা দিয়েছে। প্রধানমন্ত্রী অ্যান্ডি বার্নহ্যাম বলেছেন, গুরুত্বপূর্ণ অবকাঠামোতে রাষ্ট্রীয় মদদে হামলা তারা সহ্য করবেন না।",
+   "question_bn": "সাইবার হামলা কি এখন যুদ্ধের নতুন অস্ত্র হয়ে উঠছে বলে মনে করেন? হ্যাঁ, নাকি না?",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector"
+  },
+  {
+   "cat": "sports",
+   "scene": "football",
+   "short_bn": "৫-০ গোলে জিতল রিয়াল মাদ্রিদ",
+   "title_bn": "ওসাসুনাকে ৫-০ গোলে উড়িয়ে দিল রিয়াল মাদ্রিদ",
+   "title_en": "Real Madrid thrash Osasuna 5-0",
+   "source": "Real Madrid",
+   "url": "https://www.realmadrid.com/en-US/news/football/first-team/reports/cronica-real-madrid-osasuna-j16-liga-13-12-2026"
+  },
+  {
+   "cat": "bd",
+   "scene": "abstract",
+   "short_bn": "প্রশিক্ষণ পাবেন ৮৮ হাজার শিক্ষক",
+   "title_bn": "২৪৯ কোটি টাকার প্রকল্পে প্রশিক্ষণ পাবেন ৮৮ হাজার ৬৪৭ জন শিক্ষক ও শিক্ষা কর্মকর্তা",
+   "title_en": "Tk 249 crore project to train 88,647 teachers",
+   "source": "The Business Standard",
+   "url": "https://www.tbsnews.net/bangladesh/education/tk249cr-project-upskill-88647-secondary-teachers-improve-education-quality"
+  },
+  {
+   "cat": "intl",
+   "scene": "war",
+   "short_bn": "কুয়েতের ঘাঁটিতে ইরানের ড্রোন হামলা",
+   "title_bn": "কুয়েতের আলি আল সালেম বিমানঘাঁটিতে ড্রোন হামলার দাবি ইরানের",
+   "title_en": "Iran claims drone attack on Kuwaiti airbase",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase"
+  },
+  {
+   "cat": "intl",
+   "scene": "abstract",
+   "short_bn": "নেপচুনের ওপারে লুকানো গ্রহ?",
+   "title_bn": "নেপচুনের ওপারে পৃথিবীর দ্বিগুণ পর্যন্ত ভরের অজানা গ্রহ থাকতে পারে, বলছেন বিজ্ঞানীরা",
+   "title_en": "A planet may be hiding beyond Neptune",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261214013817.htm"
+  },
+  {
+   "cat": "bd",
+   "scene": "economy",
+   "short_bn": "কার্বন বেচে আয়ের পথে বাংলাদেশ",
+   "title_bn": "কার্বন নিঃসরণ কমিয়ে আয় করতে চায় বাংলাদেশ, খসড়া কাঠামোতে মন্ত্রিসভার নীতিগত সায়",
+   "title_en": "Bangladesh plans carbon market",
+   "source": "The Daily Star",
+   "url": "https://www.thedailystar.net/news/environment/news/bangladesh-wants-turn-emission-cuts-cash-heres-how-4360886"
+  },
+  {
+   "cat": "intl",
+   "scene": "world",
+   "short_bn": "৭ অক্টোবর নিয়ে ইসরায়েলে তদন্ত",
+   "title_bn": "৭ অক্টোবরের ব্যর্থতা খতিয়ে দেখতে রাষ্ট্রীয় তদন্ত কমিশন অনুমোদন করল ইসরায়েলের মন্ত্রিসভা",
+   "title_en": "Israel approves state inquiry into October 7 failures",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/14/israeli-cabinet-approves-state-inquiry-into-october-7-attack-failures"
+  },
+  {
+   "cat": "intl",
+   "scene": "usa",
+   "short_bn": "লস অ্যাঞ্জেলেসে প্রথম দক্ষিণ এশীয় মেয়র",
+   "title_bn": "লস অ্যাঞ্জেলেসের প্রথম দক্ষিণ এশীয় মেয়র হিসেবে শপথ নিলেন নিত্যা রমন",
+   "title_en": "Nithya Raman sworn in as Los Angeles mayor",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/14/nithya-raman-sworn-in-as-los-angeles-mayor"
+  }
+ ]
+}
