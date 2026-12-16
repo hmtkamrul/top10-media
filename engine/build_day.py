@@ -51,6 +51,7 @@ r.SRC_BN.update({"Kyiv Post": "কিয়েভ পোস্ট", "The Local F
 r.SRC_BN.update({"Daily Caller": "ডেইলি কলার"})
 r.SRC_BN.update({"Daily Amar Desh": "আমার দেশ", "Xinhua": "সিনহুয়া"})
 r.SRC_BN.update({"Textile Focus": "টেক্সটাইল ফোকাস", "Al Jazeera": "আল জাজিরা"})
+r.SRC_BN.update({"Just Security": "জাস্ট সিকিউরিটি", "Ajker Patrika": "আজকের পত্রিকা"})
 r.SRC_BN.update({"Dongqiudi": "দংছিউদি"})
 r.SRC_BN.update({"NASA": "নাসা", "Morning Star": "মর্নিং স্টার"})
 r.SRC_BN.update({"Deccan Herald": "ডেকান হেরাল্ড", "Mothership": "মাদারশিপ", "Bangladesh Post": "বাংলাদেশ পোস্ট"})
