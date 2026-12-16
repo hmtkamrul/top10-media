@@ -58,6 +58,7 @@ r.SRC_BN.update({"NewsBytes": "নিউজবাইটস", "OnlineKhabar": "�
 r.SRC_BN.update({"World Today Journal": "ওয়ার্ল্ড টুডে জার্নাল"})
 r.SRC_BN.update({"National Security Journal": "ন্যাশনাল সিকিউরিটি জার্নাল"})
 r.SRC_BN.update({"The Guardian": "দ্য গার্ডিয়ান", "The Independent": "দ্য ইনডিপেনডেন্ট"})
+r.SRC_BN.update({"Channel i": "চ্যানেল আই"})
 r.SRC_BN.update({"RFE/RL": "রেডিও ফ্রি ইউরোপ", "Real Madrid": "রিয়াল মাদ্রিদ", "The Business Standard": "দ্য বিজনেস স্ট্যান্ডার্ড"})
 PAGE = "Top 10 Breaking News"
 FRAMES, FPS, LOOPS = 36, 12, 3        # 3 s loop x 3 = 9 s video
