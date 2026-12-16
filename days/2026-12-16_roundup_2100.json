@@ -1,0 +1,135 @@
+{
+ "date_bn": "১৬ ডিসেম্বর ২০২৬",
+ "edition": "evening",
+ "stories": [
+  {
+   "cat": "intl",
+   "format": "video",
+   "scene": "war",
+   "short_bn": "বন্দি ফেরার মাঝেই হামলা, নিহত ১১",
+   "kicker_bn": "শুধু কিয়েভেই প্রাণ গেল ৭ জনের",
+   "points_bn": [
+    "আহত অন্তত ২০ জন, তাদের মধ্যে ৪ শিশু",
+    "দুই দিনে ৩ হাজারের বেশি বন্দি বিনিময়ের কথা",
+    "জেলেনস্কির অভিযোগ, আলোচনা ভেস্তে দিচ্ছে রাশিয়া",
+    "থমকে আছে যুদ্ধ থামানোর শান্তি আলোচনা"
+   ],
+   "title_bn": "বন্দি বিনিময়ের মাঝেই ইউক্রেনে রুশ হামলা, নিহত অন্তত ১১",
+   "title_en": "Russia hits Ukraine with deadly attacks as biggest prisoner swap under way",
+   "caption_bn": "যুদ্ধের সবচেয়ে বড় বন্দি বিনিময় চলার মধ্যেই ইউক্রেনে রাশিয়ার হামলায় অন্তত ১১ জন নিহত হয়েছেন। এর মধ্যে কিয়েভে ৭ জন, দিনিপ্রোপেত্রোভস্ক ও জাপোরিঝিয়ায় ২ জন এবং কিরোভোহরাদে ২ জন। আহত অন্তত ২০ জন। শান্তি আলোচনা এখনো থমকে আছে।",
+   "question_bn": "এই যুদ্ধ কি আগামী বছর থামবে বলে মনে করেন?",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way"
+  },
+  {
+   "cat": "intl",
+   "format": "video",
+   "scene": "usa",
+   "short_bn": "মার্কিন এজেন্টের নামে হত্যা মামলা",
+   "title_bn": "নার্স অ্যালেক্স প্রেটিকে গুলি করে হত্যার ঘটনায় মার্কিন সীমান্তরক্ষী এজেন্টের বিরুদ্ধে হত্যার অভিযোগ",
+   "title_en": "US immigration agent charged with second-degree murder over Alex Pretti shooting",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/15/us-immigration-agent-who-shot-alex-pretti-charged-with-second-degree-murder"
+  },
+  {
+   "cat": "bd",
+   "format": "video",
+   "scene": "bridge",
+   "mood": "hopeful",
+   "short_bn": "৫৩ হাজার কোটির ২১ প্রকল্পে সায়",
+   "kicker_bn": "দুই রেল প্রকল্পেই ১৭ হাজার ৮১৮ কোটি",
+   "points_bn": [
+    "লাকসাম-চট্টগ্রাম ১৩১ কিমি রেল হবে ডুয়েলগেজ",
+    "রেলে আসবে নতুন ২০০টি যাত্রীবাহী কোচ",
+    "২১ এলাকার পল্লী বিদ্যুতে ৬,১৬৭ কোটি টাকা",
+    "১,৪৮৮ কোটি টাকায় হবে বগা সেতু"
+   ],
+   "title_bn": "রেল, সেতু, বিদ্যুৎসহ ৫৩ হাজার ৫২৫ কোটি টাকার ২১ প্রকল্প অনুমোদন করল একনেক",
+   "title_en": "Ecnec approves 21 projects worth Tk 53,525 crore",
+   "caption_bn": "মঙ্গলবার একনেকের সভায় ৫৩ হাজার ৫২৫ কোটি টাকার ২১টি প্রকল্প অনুমোদন পেয়েছে, এর ১৯টি নতুন। লাকসাম থেকে চট্টগ্রাম ১৩১ দশমিক ২০ কিলোমিটার রেলপথ ডুয়েলগেজ করা হবে, ব্যয় ১৪ হাজার ২২০ কোটি টাকা। পল্লী বিদ্যুৎ, মাধ্যমিক শিক্ষা, বিমানবন্দরের রানওয়ে ও বগা সেতুর প্রকল্পও আছে।",
+   "question_bn": "কোন প্রকল্পটি আগে শেষ হওয়া দরকার: রেল, সেতু, নাকি বিদ্যুৎ?",
+   "source": "Dhaka Tribune",
+   "url": "https://www.dhakatribune.com/bangladesh/government-affairs/427631/ecnec-approves-21-projects-railway-expansion"
+  },
+  {
+   "cat": "intl",
+   "format": "video",
+   "scene": "war",
+   "bg_image": "assets/bg_iran_hormuz_war.jpg",
+   "short_bn": "‘লড়াই জিতেও যুদ্ধ হারছে আমেরিকা’",
+   "quote_by": "বিশ্লেষণ: মাইকেল শ্মিট, আইন অধ্যাপক",
+   "points_bn": [
+    "নয় মাস পরও হরমুজ প্রণালি বেশিরভাগই বন্ধ",
+    "দাবি ছিল নিঃশর্ত আত্মসমর্পণ, এখন প্রণালি খোলার দরকষাকষি",
+    "খরচ হওয়া গোলাবারুদ পূরণে লাগতে পারে কয়েক বছর",
+    "প্রণালি সুরক্ষায় সাড়া দেয়নি বেশিরভাগ মিত্র"
+   ],
+   "title_bn": "বিশ্লেষণ: প্রায় সব লড়াই জিতেও ইরান যুদ্ধে হারছে যুক্তরাষ্ট্র",
+   "title_en": "The Iran War: A Case Study in (Likely) Strategic Defeat",
+   "caption_bn": "এটি মতামত/বিশ্লেষণ। ইউনিভার্সিটি অব রিডিংয়ের আন্তর্জাতিক আইনের অধ্যাপক মাইকেল শ্মিট গত ২০ নভেম্বর জাস্ট সিকিউরিটিতে লিখেছেন, প্রায় প্রতিটি সামরিক লড়াইয়ে জিতলেও যুক্তরাষ্ট্র যুদ্ধটি হারছে। তাঁর মতে এই মূল্যায়ন সাময়িক। তেলের দাম, গোলাবারুদের মজুত, মিত্রদের সমর্থন ও ভাবমূর্তি, সব দিকেই ওয়াশিংটন পিছিয়ে পড়েছে।",
+   "question_bn": "আপনার মতে এই যুদ্ধে বেশি ক্ষতি কার: যুক্তরাষ্ট্রের, নাকি ইরানের?",
+   "source": "Just Security",
+   "url": "https://www.justsecurity.org/165342/iran-war-case-study-likely-strategic-defeat/"
+  },
+  {
+   "cat": "bd",
+   "format": "video",
+   "scene": "abstract",
+   "short_bn": "১,৩০০ টেকনোলজিস্ট নিয়োগ হচ্ছে",
+   "title_bn": "এক সপ্তাহের মধ্যে শুরু হচ্ছে প্রায় ১,৩০০ মেডিকেল টেকনোলজিস্ট নিয়োগের প্রক্রিয়া",
+   "title_en": "Recruitment of 1,300 medical technologists to begin within a week",
+   "source": "The Business Standard",
+   "url": "https://www.tbsnews.net/bangladesh/health/recruitment-1300-medical-technologists-begin-within-week-state-minister-1633841"
+  },
+  {
+   "cat": "tech",
+   "format": "video",
+   "scene": "abstract",
+   "short_bn": "সাইবার হামলার ঢেউ অস্ট্রেলিয়ায়",
+   "title_bn": "অস্ট্রেলিয়ার বড় কোম্পানিগুলোতে একের পর এক সাইবার হামলা, তদন্তে সরকার",
+   "title_en": "Australia investigates wave of cyberattacks",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/16/australia-investigates-wave-of-cyberattacks-as-albanese-urges-ai-safeguards"
+  },
+  {
+   "cat": "bd",
+   "format": "video",
+   "scene": "economy",
+   "short_bn": "পোশাক কারখানার নিরাপত্তায় নতুন চুক্তি",
+   "title_bn": "তৈরি পোশাক কারখানার স্বাস্থ্য ও নিরাপত্তা তদারকি চালু রাখতে ব্র্যান্ড ও শ্রমিক ইউনিয়নের নতুন চুক্তি",
+   "title_en": "New interim Accord deal extends safety monitoring in RMG sector",
+   "source": "The Daily Star",
+   "url": "https://www.thedailystar.net/business/news/new-interim-accord-deal-extends-safety-monitoring-rmg-sector-4360831"
+  },
+  {
+   "cat": "intl",
+   "format": "video",
+   "scene": "world",
+   "short_bn": "রানি মা সিরিকিতের শেষ বিদায়",
+   "title_bn": "ব্যাংককে রানি মা সিরিকিতের রাজকীয় শেষকৃত্যে হাজারো মানুষ",
+   "title_en": "Thousands gather in Thailand for Queen Mother Sirikit's cremation",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/16/thousands-gather-in-thailand-for-queen-mother-sirikits-cremation-rites"
+  },
+  {
+   "cat": "bd",
+   "format": "video",
+   "scene": "economy",
+   "short_bn": "আফ্রিকার বাজারে নজর রপ্তানিকারকদের",
+   "title_bn": "আফ্রিকার বাজারে রপ্তানি বাড়াতে বাণিজ্য প্রতিনিধিদল পাঠাবে বাংলাদেশ",
+   "title_en": "Africa offers untapped opportunities for Bangladesh's exporters",
+   "source": "The Daily Star",
+   "url": "https://www.thedailystar.net/business/economy/news/africa-offers-untapped-opportunities-bangladeshs-exporters-4362016"
+  },
+  {
+   "cat": "intl",
+   "format": "video",
+   "scene": "abstract",
+   "short_bn": "১৬ বছর পর খনি দুর্ঘটনায় মামলা",
+   "title_bn": "নিউজিল্যান্ডের পাইক রিভার খনি বিস্ফোরণে ২৯ জনের মৃত্যুর ঘটনায় এক ব্যক্তির বিরুদ্ধে অভিযোগ",
+   "title_en": "Man faces 29 manslaughter charges over 2010 New Zealand mine disaster",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/16/man-faces-29-manslaughter-charges-over-2010-new-zealand-mine-disaster"
+  }
+ ]
+}
