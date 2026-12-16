@@ -1,0 +1,109 @@
+{
+ "date_bn": "১৬ ডিসেম্বর ২০২৬",
+ "edition": "noon",
+ "stories": [
+  {
+   "cat": "bd",
+   "format": "video",
+   "scene": "abstract",
+   "mood": "hopeful",
+   "bg_image": "assets/bg_bangladesh.jpg",
+   "short_bn": "বিজয় দিবসে স্মৃতিসৌধে মানুষের ঢল",
+   "kicker_bn": "লাল-সবুজে সেজে শিশু থেকে প্রবীণ",
+   "points_bn": [
+    "পৌষের শীত উপেক্ষা করে সকাল থেকেই ভিড়",
+    "ফুল হাতে শ্রদ্ধা জানালেন নানা পেশার মানুষ",
+    "ভোরে ৩১ বার তোপধ্বনিতে দিনের সূচনা",
+    "আজ দেশজুড়ে পালিত হচ্ছে ৫৫তম বিজয় দিবস"
+   ],
+   "title_bn": "মহান বিজয় দিবসে জাতীয় স্মৃতিসৌধে মানুষের ঢল, ফুলে ফুলে বীর শহীদদের স্মরণ",
+   "title_en": "Crowds throng National Memorial on Victory Day",
+   "caption_bn": "আজ ৫৫তম মহান বিজয় দিবস। ভোরে ৩১ বার তোপধ্বনির মধ্য দিয়ে দিনটি শুরু হয়। রাষ্ট্রীয় আনুষ্ঠানিকতার পর সাভারের জাতীয় স্মৃতিসৌধ সবার জন্য খুলে দিলে ফুল হাতে মানুষের ঢল নামে। শিশু-কিশোর থেকে প্রবীণ, অনেকেই এসেছেন লাল-সবুজ পোশাকে। বীর শহীদদের প্রতি বিনম্র শ্রদ্ধা।",
+   "question_bn": "আজকের বিজয় দিবস আপনি কীভাবে কাটাচ্ছেন?",
+   "source": "Channel i",
+   "url": "https://www.channelionline.com/national-memorial-gets-crowd-people-pay-tribute/"
+  },
+  {
+   "cat": "intl",
+   "scene": "world",
+   "short_bn": "৫০০ করে বন্দি বিনিময় রাশিয়া-ইউক্রেনের",
+   "title_bn": "যুদ্ধের সবচেয়ে বড় বন্দি বিনিময়: ৫০০ করে সেনা ফেরাল রাশিয়া ও ইউক্রেন",
+   "title_en": "Russia and Ukraine conduct largest prisoner swap",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war"
+  },
+  {
+   "cat": "bd",
+   "scene": "bridge",
+   "short_bn": "আজ চালু হচ্ছে থার্ড টার্মিনাল",
+   "title_bn": "বিজয় দিবসে চালু হচ্ছে শাহজালাল বিমানবন্দরের থার্ড টার্মিনাল, বছরে যাত্রী ধারণক্ষমতা হবে ২ কোটি ৪০ লাখ",
+   "title_en": "HSIA Terminal-3 opens at last",
+   "source": "The Daily Star",
+   "url": "https://www.thedailystar.net/news/bangladesh/news/hsia-terminal-3-opens-last-4362086"
+  },
+  {
+   "cat": "tech",
+   "scene": "abstract",
+   "short_bn": "ইউরোপে টেসলার স্বয়ংচালনায় সায়",
+   "title_bn": "ইউরোপীয় ইউনিয়নে টেসলার চালক-সহায়ক স্বয়ংচালনা প্রযুক্তি অনুমোদনে ভোট দিল সদস্যদেশগুলো",
+   "title_en": "EU countries vote to approve Tesla assisted driving",
+   "source": "TeslaNorth",
+   "url": "https://teslanorth.com/2026/12/15/tesla-assisted-driving-eu-approval-vote/"
+  },
+  {
+   "cat": "intl",
+   "scene": "world",
+   "short_bn": "কিউবা-নিকারাগুয়ার সঙ্গে ছিন্ন সম্পর্ক",
+   "title_bn": "কিউবা ও নিকারাগুয়ার সঙ্গে কূটনৈতিক সম্পর্ক ছিন্ন করল কলম্বিয়া",
+   "title_en": "Colombia cuts ties with Cuba and Nicaragua",
+   "source": "Euronews",
+   "url": "https://www.euronews.com/2026/12/15/colombia-cuts-diplomatic-ties-with-cuba-and-nicaragua-president-de-la-espriella-says"
+  },
+  {
+   "cat": "bd",
+   "scene": "economy",
+   "short_bn": "ইইউর সঙ্গে বাণিজ্য আলোচনা শুরু",
+   "title_bn": "ব্রাসেলসে বাংলাদেশ-ইইউ মুক্ত বাণিজ্য চুক্তি নিয়ে প্রথম দফার আলোচনা শুরু",
+   "title_en": "Exploratory FTA talks with EU begin in Brussels",
+   "source": "The Daily Star",
+   "url": "https://www.thedailystar.net/business/economy/news/exploratory-fta-talks-eu-begin-brussels-4361926"
+  },
+  {
+   "cat": "sports",
+   "scene": "football",
+   "short_bn": "বার্সার ৩-০ জয়, ক্যানসেলোর লাল কার্ড",
+   "title_bn": "কোপা দেল রেতে রিয়াল জারাগোজাকে ৩-০ গোলে হারাল বার্সেলোনা",
+   "title_en": "Barcelona cruise to Copa del Rey win",
+   "source": "Arab News",
+   "url": "https://www.arabnews.com/football/barcelona-cruise-to-opening-copa-del-rey-win-3016629",
+   "mood": "sports"
+  },
+  {
+   "cat": "intl",
+   "scene": "war",
+   "short_bn": "আল জাজিরার সাংবাদিক আটক, পরে মুক্ত",
+   "title_bn": "পশ্চিম তীরে আল জাজিরার সাংবাদিককে আটকের কয়েক ঘণ্টা পর ছেড়ে দিল ইসরায়েলি বাহিনী",
+   "title_en": "Israeli forces release Al Jazeera correspondent",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/15/israeli-forces-arrest-al-jazeera-correspondent-in-occupied-west-bank"
+  },
+  {
+   "cat": "tech",
+   "scene": "abstract",
+   "short_bn": "ওরিয়ন নীহারিকার চোখধাঁধানো ছবি",
+   "title_bn": "নাসার রোমান টেলিস্কোপে ধরা পড়ল নবজাতক তারায় ভরা ওরিয়ন নীহারিকা",
+   "title_en": "NASA Roman telescope reveals Orion nebula",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261212012822.htm"
+  },
+  {
+   "cat": "intl",
+   "scene": "world",
+   "short_bn": "‘ভারাক্রান্ত মনে’ বিদায় গুতেরেসের",
+   "title_bn": "‘ভারাক্রান্ত হৃদয়ে বিদায় নিচ্ছি’: জাতিসংঘ সাধারণ পরিষদে গুতেরেস",
+   "title_en": "Guterres leaves with a heavy heart",
+   "source": "The National",
+   "url": "https://www.thenationalnews.com/news/2026/12/14/un-chief-leaving-with-heavy-heart-as-impunity-reigns-in-the-world/"
+  }
+ ]
+}
