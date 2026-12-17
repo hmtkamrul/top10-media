@@ -1,0 +1,139 @@
+{
+ "date_bn": "১৭ ডিসেম্বর ২০২৬",
+ "edition": "evening",
+ "stories": [
+  {
+   "cat": "intl",
+   "format": "video",
+   "scene": "usa",
+   "short_bn": "এপস্টেইন বিলে ট্রাম্পের ভেটো",
+   "title_bn": "এপস্টেইনের আরও নথি প্রকাশের বিলে ভেটো দিলেন ট্রাম্প",
+   "title_en": "Trump vetoes Epstein bill minutes before midnight deadline",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/17/trump-vetos-epstein-bill",
+   "bg_image": "assets/bg_trump_2.jpg"
+  },
+  {
+   "cat": "bd",
+   "format": "video",
+   "scene": "economy",
+   "mood": "hopeful",
+   "bg_image": "assets/bg_bangladesh.jpg",
+   "short_bn": "বাংলাদেশকে ৭৯ কোটি ডলার দিচ্ছে এডিবি",
+   "kicker_bn": "সুফল পাবে ২ কোটি ১০ লাখের বেশি শিক্ষার্থী",
+   "points_bn": [
+    "প্রাথমিক ও মাধ্যমিক শিক্ষায় ৩৫ কোটি ডলার",
+    "৯ লাখ মানুষের জন্য পানি ও স্যানিটেশন",
+    "উপকৃত হবেন ১ লাখ ৯০ হাজারের বেশি কৃষক",
+    "রেলে আসবে ২০০টি যাত্রীবাহী কোচ"
+   ],
+   "title_bn": "শিক্ষা, কৃষি, পানি ও রেলে ৭৯ কোটি ৫১ লাখ ডলার দিতে এডিবির সঙ্গে ৪ চুক্তি",
+   "title_en": "ADB, Bangladesh sign $795m in loans for education, agriculture, water and rail",
+   "caption_bn": "বাংলাদেশ ও এশীয় উন্নয়ন ব্যাংক (এডিবি) আজ ৭৯ কোটি ৫১ লাখ ডলারের চারটি ঋণচুক্তি সই করেছে। শিক্ষা কর্মসূচিতে ৩০ কোটি ডলার ঋণের সঙ্গে আছে ৫ কোটি ডলার অনুদান। উচ্চমূল্যের ফসল, কুমিল্লাসহ কয়েকটি শহরের পানি ও স্যানিটেশন এবং রেলের ২০০টি কোচ কেনার প্রকল্পও এতে রয়েছে।",
+   "question_bn": "এর মধ্যে কোন খাতটি সবচেয়ে জরুরি: শিক্ষা, কৃষি, পানি নাকি রেল?",
+   "source": "The Business Standard",
+   "url": "https://www.tbsnews.net/economy/adb-bangladesh-sign-795m-loans-improve-education-agriculture-water-and-rail-services-1635836"
+  },
+  {
+   "cat": "intl",
+   "format": "video",
+   "scene": "world",
+   "bg_image": "assets/bg_trump_3.jpg",
+   "short_bn": "‘ট্রাম্প রাশিয়ার পক্ষ নিচ্ছেন’",
+   "quote_by": "ভলোদিমির জেলেনস্কি, ইউক্রেনের প্রেসিডেন্ট",
+   "points_bn": [
+    "ট্রাম্প বলেন, জেলেনস্কি চুক্তি চান বলে মনে হয় না",
+    "জেলেনস্কির জবাব: এটি একেবারে বাজে কথা",
+    "ইইউ সম্মেলনে জেলেনস্কির পাশে ইউরোপের নেতারা",
+    "রুশদের পর্যটক ভিসা অনেক কমাতে একমত ইইউ"
+   ],
+   "title_bn": "‘ট্রাম্প রাশিয়ার পক্ষ নিচ্ছেন’, বললেন জেলেনস্কি",
+   "title_en": "Trump 'taking Russia's side', says Zelensky",
+   "caption_bn": "জি-২০ সম্মেলনে ট্রাম্প বলেছিলেন, জেলেনস্কি চুক্তি চান বলে তিনি মনে করেন না। জবাবে ইউক্রেনের প্রেসিডেন্ট একে বাজে কথা বলেছেন। তাঁর মতে, এতে বোঝা যায় ট্রাম্প রাশিয়ার পক্ষ নিচ্ছেন। একই সময়ে ইইউ সম্মেলনে জেলেনস্কির প্রতি সমর্থন জানিয়েছেন ইউরোপের নেতারা।",
+   "question_bn": "যুদ্ধ থামাতে ট্রাম্প কি নিরপেক্ষ ভূমিকা রাখছেন? হ্যাঁ, নাকি না?",
+   "source": "AFP",
+   "url": "https://www.freemalaysiatoday.com/category/world/2026/12/17/trump-taking-russia-s-side-says-zelensky"
+  },
+  {
+   "cat": "bd",
+   "format": "video",
+   "scene": "cricket",
+   "short_bn": "১৫ কোটি রুপিতে নাহিদ রানা",
+   "title_bn": "১৫ কোটি রুপিতে রাজস্থানে নাহিদ রানা, আইপিএলে বাংলাদেশি রেকর্ড",
+   "title_en": "Nahid Rana becomes most expensive Bangladeshi player in IPL history",
+   "source": "ETV Bharat",
+   "url": "https://www.etvbharat.com/en/sports/ipl-2027-mini-auction-nahid-rana-becomes-most-expensive-bangladeshi-player-in-tournament-history-enn26121607007",
+   "mood": "sports"
+  },
+  {
+   "cat": "intl",
+   "format": "video",
+   "scene": "abstract",
+   "short_bn": "খনি বিস্ফোরণে নিহত বেড়ে ৩৩",
+   "title_bn": "পশ্চিমবঙ্গের কয়লাখনি বিস্ফোরণে নিহত বেড়ে ৩৩, আটকা আরও অনেকে",
+   "title_en": "Death toll rises to 33 in India coal mine explosion",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/17/death-toll-rises-to-33-in-india-coal-mine-explosion"
+  },
+  {
+   "cat": "intl",
+   "format": "video",
+   "scene": "war",
+   "bg_image": "assets/bg_iran_leaders.jpg",
+   "short_bn": "‘মার্কিন সেনাবাহিনী কেন জিততে পারে না?’",
+   "quote_by": "বিশ্লেষণ: মার্ক থম্পসন, সাংবাদিক",
+   "points_bn": [
+    "ট্রাম্প বলেছিলেন ছোট অভিযান, ১০ মাসেও শেষ নেই",
+    "হামলার আগেই ‘কুৎসিত’ পরিণতির সতর্কতা দেন কমান্ডার",
+    "ইরানসহ নানা যুদ্ধে গেছে বিপুল অর্থ ও হাজারো প্রাণ",
+    "শুধু দামি অস্ত্রে যুদ্ধ জেতা যায় না, মত তাঁর"
+   ],
+   "title_bn": "বিশ্লেষণ: ইরানেও কেন জিততে পারছে না বিশ্বের সবচেয়ে শক্তিশালী সেনাবাহিনী",
+   "title_en": "Why can't the US military win?",
+   "caption_bn": "এটি মতামত/বিশ্লেষণ। পুলিৎজারজয়ী সাংবাদিক মার্ক থম্পসন রেসপনসিবল স্ট্যাটক্রাফটে লিখেছেন, বিশ্বের সবচেয়ে শক্তিশালী সেনাবাহিনী দুর্বল প্রতিপক্ষের বিরুদ্ধেও জিততে পারছে না। তিনি ভিয়েতনাম, ইরাক, আফগানিস্তানের সঙ্গে ইরানের নাম নিয়েছেন। তাঁর মতে, অস্ত্রকে সবচেয়ে বড় করে দেখা এবং কংগ্রেসের দায়িত্ব এড়ানোই বড় সমস্যা।",
+   "question_bn": "আপনার মতে এই যুদ্ধে কে বেশি চাপে: যুক্তরাষ্ট্র, নাকি ইরান?",
+   "source": "Responsible Statecraft",
+   "url": "https://responsiblestatecraft.org/why-us-cant-win-wars/"
+  },
+  {
+   "cat": "bd",
+   "format": "video",
+   "scene": "economy",
+   "short_bn": "দেশে এল নতুন দুই ইলেকট্রিক গাড়ি",
+   "title_bn": "বাংলাদেশের বাজারে দুটি বৈদ্যুতিক এসইউভি আনল লিপমোটর, কারখানার পরিকল্পনা",
+   "title_en": "Global automaker Leapmotor enters Bangladesh's EV market with two SUVs",
+   "source": "The Business Standard",
+   "url": "https://www.tbsnews.net/bangladesh/global-automaker-leapmotor-enters-bangladeshs-ev-market-two-suvs-1635786"
+  },
+  {
+   "cat": "intl",
+   "format": "video",
+   "scene": "world",
+   "short_bn": "জাতিসংঘের পরের প্রধান কে? অচলাবস্থা",
+   "title_bn": "১১ দফা ভোটেও জাতিসংঘের পরবর্তী মহাসচিব বাছতে পারল না নিরাপত্তা পরিষদ",
+   "title_en": "Security Council fails to break deadlock over next UN secretary-general",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general"
+  },
+  {
+   "cat": "intl",
+   "format": "video",
+   "scene": "world",
+   "short_bn": "ইরাকে ৩ সশস্ত্র ব্রিগেড বিলুপ্তির আদেশ",
+   "title_bn": "কাতাইব হিজবুল্লাহ-সংশ্লিষ্ট তিন ব্রিগেড ভেঙে দেওয়ার নির্দেশ ইরাকের প্রধানমন্ত্রীর",
+   "title_en": "Iraq's al-Zaidi wins support with bid to tackle corruption and armed groups",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/17/iraqs-al-zaidi-wins-support-with-bid-to-tackle-corruption-and-armed-groups"
+  },
+  {
+   "cat": "intl",
+   "format": "video",
+   "scene": "abstract",
+   "short_bn": "১ লাখ ৪৬ হাজার বছর আগের বুদ্ধি",
+   "title_bn": "চীনে ১ লাখ ৪৬ হাজার বছর আগের পাথরের হাতিয়ারে মিলল প্রাচীন মানুষের পরিকল্পনার ছাপ",
+   "title_en": "146,000-year-old discovery reveals the hidden genius of ancient humans",
+   "source": "ScienceDaily",
+   "url": "https://sciencedaily.com/releases/2026/12/261216061748.htm"
+  }
+ ]
+}
