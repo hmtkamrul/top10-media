@@ -1,0 +1,106 @@
+{
+ "date_bn": "১৭ ডিসেম্বর ২০২৬",
+ "edition": "noon",
+ "stories": [
+  {
+   "cat": "intl",
+   "format": "video",
+   "scene": "war",
+   "short_bn": "ইসরায়েলি গোলায় নিহত ৪ শান্তিরক্ষী",
+   "kicker_bn": "চারজনই নেপালি, আহত আরও ১৫",
+   "points_bn": [
+    "দক্ষিণ সিরিয়ায় জাতিসংঘের অবস্থানে আঘাত",
+    "ইসরায়েলের দাবি, গোলাটি লক্ষ্যভ্রষ্ট হয়েছিল",
+    "তদন্ত কমিটি গঠনের নির্দেশ ইসরায়েলি সেনাপ্রধানের",
+    "সিরিয়া বলছে, আন্তর্জাতিক আইনের স্পষ্ট লঙ্ঘন"
+   ],
+   "title_bn": "সিরিয়ায় ইসরায়েলি গোলায় জাতিসংঘের ৪ শান্তিরক্ষী নিহত",
+   "title_en": "Israeli shell kills four UN peacekeepers in southern Syria",
+   "caption_bn": "দক্ষিণ সিরিয়ায় জাতিসংঘের একটি অবস্থানে ইসরায়েলি আর্টিলারি গোলার আঘাতে চার নেপালি শান্তিরক্ষী নিহত ও ১৫ জন আহত হয়েছেন। ইসরায়েলি সামরিক বাহিনী বলছে, এটি দুর্ঘটনা; গোলাটি লক্ষ্য থেকে সরে গিয়েছিল। জাতিসংঘ মহাসচিব আন্তোনিও গুতেরেস গভীর শোক জানিয়েছেন।",
+   "question_bn": "শান্তিরক্ষীদের নিরাপত্তায় জাতিসংঘের আর কী করা উচিত?",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know"
+  },
+  {
+   "cat": "bd",
+   "scene": "bridge",
+   "short_bn": "থার্ড টার্মিনালে চালু হলো ই-গেট",
+   "title_bn": "শাহজালাল বিমানবন্দরের থার্ড টার্মিনালে আংশিক কার্যক্রম শুরু, চালু স্বয়ংক্রিয় ই-গেট",
+   "title_en": "Third terminal launches e-gates, eight flights in first three days",
+   "source": "Dhaka Tribune",
+   "url": "https://www.dhakatribune.com/bangladesh/dhaka/427740/third-terminal-launches-e-gates-eight-flights"
+  },
+  {
+   "cat": "intl",
+   "scene": "world",
+   "short_bn": "ইইউর পথে আরও এগোচ্ছে ইউক্রেন",
+   "title_bn": "বছর শেষের মধ্যে ইউক্রেন ও মলদোভার বাকি ইইউ সদস্যপদ অধ্যায় খোলায় সায় নেতাদের",
+   "title_en": "European leaders agree to open Ukraine's final accession clusters by end of year",
+   "source": "Kyiv Independent",
+   "url": "https://kyivindependent.com/european-leaders-agree-to-open-ukraines-final-accession-clusters-by-end-of-year-eu-council-says/"
+  },
+  {
+   "cat": "bd",
+   "scene": "economy",
+   "short_bn": "গদখালীতে ৩ কোটি টাকার ফুল বিক্রি",
+   "title_bn": "যশোরের গদখালী বাজারে দুই দিনে প্রায় ৩ কোটি টাকার ফুল বিক্রি",
+   "title_en": "Gadkhali sells flowers worth 3 crore taka in two days",
+   "source": "NTV",
+   "url": "https://www.ntvbd.com/bangladesh/news-1853189"
+  },
+  {
+   "cat": "tech",
+   "scene": "abstract",
+   "short_bn": "শিশুদের এআই: গুগলের ১০০ কোটি ডলার",
+   "title_bn": "স্কুলে এআই ব্যবহার নিয়ে অভিযোগ মেটাতে ১০০ কোটি ডলার দিতে রাজি গুগল",
+   "title_en": "Google agrees to $1bn settlement over AI use in schools",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/economy/2026/12/16/google-agrees-to-1bn-settlement-over-ai-use-in-schools"
+  },
+  {
+   "cat": "intl",
+   "scene": "world",
+   "short_bn": "ল্য পেনের আবেদন নাকচ",
+   "title_bn": "তহবিল অপব্যবহার মামলায় মারিন ল্য পেনের আবেদন নাকচ করল ফ্রান্সের সর্বোচ্চ আদালত",
+   "title_en": "France's top court rejects Marine Le Pen's graft case challenge",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/17/frances-top-court-rejects-marine-le-pens-graft-case-challenge"
+  },
+  {
+   "cat": "sports",
+   "scene": "football",
+   "short_bn": "টানা দ্বিতীয়বার চ্যাম্পিয়ন পিএসজি",
+   "title_bn": "মামেলোদি সানডাউনসকে ২-০ গোলে হারিয়ে আবার ইন্টারকন্টিনেন্টাল কাপ জিতল পিএসজি",
+   "title_en": "PSG beat Mamelodi Sundowns to retain the FIFA Intercontinental Cup",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/sports/2026/12/16/psg-beat-mamelodi-sundowns-to-retain-the-fifa-intercontinental-cup-in-qatar"
+  },
+  {
+   "cat": "bd",
+   "scene": "world",
+   "short_bn": "মালদ্বীপে বাণিজ্য ৫ গুণের লক্ষ্য",
+   "title_bn": "৫ বছরে বাংলাদেশ-মালদ্বীপ বাণিজ্য ১ কোটি থেকে ৫ কোটি ডলারে নেওয়ার লক্ষ্য",
+   "title_en": "Dhaka and Male target $50 million in bilateral trade by 2032",
+   "source": "Dhaka Tribune",
+   "url": "https://www.dhakatribune.com/bangladesh/foreign-affairs/427744/dhaka-and-male-target-50-million-in-bilateral"
+  },
+  {
+   "cat": "intl",
+   "scene": "abstract",
+   "short_bn": "বিবিসির খরচ দেবে সব পরিবার",
+   "title_bn": "টিভি লাইসেন্স ফি বদলে যুক্তরাজ্যের সব পরিবারের কাছ থেকে বিবিসির অর্থ নেওয়ার ঘোষণা",
+   "title_en": "BBC to be funded by all UK households under reduced TV licence fee",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/economy/2026/12/17/bbc-to-be-funded-by-all-uk-households-under-reduced-tv-licence-fee"
+  },
+  {
+   "cat": "intl",
+   "scene": "abstract",
+   "short_bn": "মালিতে উদ্ধার ১৮ চীনা জিম্মি",
+   "title_bn": "খনি এলাকা থেকে অপহৃত ১৮ চীনা নাগরিককে উদ্ধার করল মালির সেনাবাহিনী",
+   "title_en": "Malian armed forces rescue 18 Chinese hostages abducted from mines",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/16/malian-armed-forces-rescue-18-chinese-hostages-abducted-from-mines"
+  }
+ ]
+}
