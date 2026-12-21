@@ -1,0 +1,107 @@
+{
+ "date_bn": "২১ ডিসেম্বর ২০২৬",
+ "edition": "noon",
+ "stories": [
+  {
+   "cat": "intl",
+   "scene": "protest",
+   "short_bn": "ইসরায়েলে বিক্ষোভে আহত বহু",
+   "title_bn": "ইসরায়েলে নতুন সরকারের বিরুদ্ধে সবচেয়ে বড় বিক্ষোভ, ৪৩ পুলিশ আহত, গ্রেপ্তার ৪৫",
+   "title_en": "Dozens injured at Israel's biggest protest yet against new government",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government"
+  },
+  {
+   "cat": "bd",
+   "scene": "bridge",
+   "short_bn": "আসছে দেশের প্রথম বৈদ্যুতিক ট্রেন",
+   "title_bn": "নারায়ণগঞ্জ-ঢাকা-জয়দেবপুর রুটে চলবে দেশের প্রথম বৈদ্যুতিক ট্রেন",
+   "title_en": "Country's first electric train on Narayanganj-Dhaka-Joydebpur route",
+   "source": "BSS",
+   "url": "https://www.bssnews.net/news-flash/458802"
+  },
+  {
+   "cat": "intl",
+   "scene": "war",
+   "short_bn": "ক্রিমিয়া সেতুতে আবার হামলা",
+   "title_bn": "ক্রিমিয়া সেতুতে ফের ইউক্রেনের হামলা, জাপোরিঝিয়ায় রুশ হামলায় নিহত ৪",
+   "title_en": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again"
+  },
+  {
+   "cat": "sports",
+   "format": "video",
+   "scene": "football",
+   "mood": "sports",
+   "short_bn": "টেবিলের তলানিতে ম্যানচেস্টার ইউনাইটেড",
+   "kicker_bn": "১৬ ম্যাচে মাত্র ১১ পয়েন্ট!",
+   "points_bn": [
+    "আর্সেনালের কাছে ৩-২ গোলে হেরেছে ইউনাইটেড",
+    "শেষ ৬ লিগ ম্যাচের ৫টিতেই হার",
+    "ব্রুনো ফার্নান্দেজের জোড়া গোলও বাঁচাতে পারেনি",
+    "শীর্ষে থাকা আর্সেনাল এখন ৬ পয়েন্টে এগিয়ে"
+   ],
+   "title_bn": "আর্সেনালের কাছে হেরে প্রিমিয়ার লিগের তলানিতে ম্যানচেস্টার ইউনাইটেড",
+   "title_en": "Manchester United go bottom of Premier League table after defeat to Arsenal",
+   "caption_bn": "এমিরেটস স্টেডিয়ামে আর্সেনালের কাছে ৩-২ গোলে হেরে প্রিমিয়ার লিগের টেবিলের তলানিতে নেমে গেছে ম্যানচেস্টার ইউনাইটেড। ১৬ ম্যাচে তাদের পয়েন্ট মাত্র ১১। ১৯৭৪ সালের পর প্রথমবার অবনমনের শঙ্কায় পড়েছে ক্লাবটি। অন্যদিকে ৬ পয়েন্টের ব্যবধানে শীর্ষে আছে আর্সেনাল।",
+   "question_bn": "ইউনাইটেড কি এই অবস্থা থেকে ঘুরে দাঁড়াতে পারবে, আপনার কী মনে হয়?",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/sports/2026/12/20/manchester-united-go-bottom-of-premier-league-table-after-defeat-to-arsenal"
+  },
+  {
+   "cat": "intl",
+   "scene": "usa",
+   "short_bn": "‘হামলাকারীর জন্য হবে নরক’: কিউবা",
+   "title_bn": "যুক্তরাষ্ট্রের হামলার আশঙ্কায় প্রস্তুত থাকার হুঁশিয়ারি দিলেন কিউবার প্রেসিডেন্ট",
+   "title_en": "Cuba warns against US invasion",
+   "source": "Al Jazeera",
+   "url": "https://aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government"
+  },
+  {
+   "cat": "bd",
+   "scene": "economy",
+   "short_bn": "পাটপণ্যে বড় ক্রয়াদেশের আশা",
+   "title_bn": "কপ৩১-এ বাংলাদেশের পাট প্যাভিলিয়নে ৩-৪ কোটি টাকার সম্ভাব্য ক্রয়াদেশ",
+   "title_en": "Move beyond traditional jute goods to boost exports",
+   "source": "The Daily Star",
+   "url": "https://www.thedailystar.net/business/economy/news/move-beyond-traditional-jute-goods-boost-exports-4365661"
+  },
+  {
+   "cat": "intl",
+   "scene": "world",
+   "short_bn": "জর্ডানে একদিনে ৯ জনের ফাঁসি",
+   "title_bn": "গির্জায় হামলার ৩ আসামিসহ ৯ জনের ফাঁসি কার্যকর করল জর্ডান",
+   "title_en": "Jordan executes three men for deadly church attack",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say"
+  },
+  {
+   "cat": "intl",
+   "scene": "war",
+   "short_bn": "তেহরানের কাছে গাড়িতে বিস্ফোরণ",
+   "title_bn": "তেহরানের কাছে গাড়ি বিস্ফোরণে বিশেষজ্ঞসহ ২ জন নিহত, গুপ্তহত্যার সন্দেহ",
+   "title_en": "Explosion near Tehran kills two in suspected assassination",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination"
+  },
+  {
+   "cat": "bd",
+   "scene": "abstract",
+   "short_bn": "বাংলাদেশি বিজ্ঞানীর নতুন প্রস্তাব",
+   "title_bn": "অজানা অণুজীব থেকে অ্যান্টিবায়োটিক খোঁজার নতুন কাঠামো দিলেন বাংলাদেশি বিজ্ঞানী",
+   "title_en": "Bangladeshi scientist proposes antibiotic discovery from unexplored microorganisms",
+   "source": "BSS",
+   "url": "https://www.bssnews.net/news/458815"
+  },
+  {
+   "cat": "intl",
+   "scene": "war",
+   "short_bn": "গাজায় ট্যাংক অভিযানে নিহত ৪",
+   "title_bn": "গাজার দেইর আল-বালাহে ইসরায়েলি ট্যাংক অভিযানে অন্তত ৪ ফিলিস্তিনি নিহত",
+   "title_en": "Israeli attacks kill 4 in Gaza",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies"
+  }
+ ]
+}
