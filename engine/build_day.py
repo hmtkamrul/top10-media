@@ -62,6 +62,7 @@ r.SRC_BN.update({"The Guardian": "দ্য গার্ডিয়ান", "Th
 r.SRC_BN.update({"Channel i": "চ্যানেল আই", "TeslaNorth": "টেসলানর্থ", "Arab News": "আরব নিউজ", "The National": "দ্য ন্যাশনাল"})
 r.SRC_BN.update({"RFE/RL": "রেডিও ফ্রি ইউরোপ", "Real Madrid": "রিয়াল মাদ্রিদ", "The Business Standard": "দ্য বিজনেস স্ট্যান্ডার্ড"})
 r.SRC_BN.update({"ETV Bharat": "ইটিভি ভারত"})
+r.SRC_BN.update({"The American Spectator": "দ্য আমেরিকান স্পেক্টেটর"})
 PAGE = "Top 10 Breaking News"
 FRAMES, FPS, LOOPS = 36, 12, 3        # 3 s loop x 3 = 9 s video
 
