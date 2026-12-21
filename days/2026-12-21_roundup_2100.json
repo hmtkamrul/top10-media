@@ -1,0 +1,99 @@
+{
+ "date_bn": "২১ ডিসেম্বর ২০২৬",
+ "edition": "evening",
+ "stories": [
+  {
+   "cat": "world",
+   "scene": "protest",
+   "short_bn": "ফ্রান্সে বিক্ষোভ, গ্রেপ্তার ৬৬২",
+   "title_bn": "জীবনযাত্রার ব্যয় নিয়ে ফ্রান্সে বিক্ষোভ, গ্রেপ্তার ৬৬২ জন",
+   "title_en": "Hundreds arrested as anti-government protests spread across France",
+   "source": "Reuters",
+   "url": "https://kathmandupost.com/world/2026/12/20/hundreds-arrested-as-anti-government-protests-spread-across-france"
+  },
+  {
+   "cat": "world",
+   "scene": "world",
+   "short_bn": "সরকার থেকে সরছে জোটসঙ্গী, চাপে আনোয়ার",
+   "title_bn": "মালয়েশিয়ায় প্রধানমন্ত্রী আনোয়ারের সরকার থেকে সমর্থন তুলে নিল বড় জোট",
+   "title_en": "Key political coalition pulls support for Malaysia PM Anwar Ibrahim",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim"
+  },
+  {
+   "cat": "bangladesh",
+   "scene": "bridge",
+   "short_bn": "ঢাকায় ১৮ রুটে মনোরেলের ভাবনা",
+   "title_bn": "ঢাকায় ১৮ রুটে মনোরেলের পরিকল্পনা, প্রথম ধাপে অগ্রাধিকার পাচ্ছে ৩টি",
+   "title_en": "Govt plans monorail on 18 routes, prioritises 3 in first phase",
+   "source": "The Business Standard",
+   "url": "https://www.tbsnews.net/bangladesh/govt-plans-monorail-18-routes-prioritises-3-first-phase-1639111"
+  },
+  {
+   "cat": "world",
+   "scene": "war",
+   "short_bn": "‘ইরান যুদ্ধ মোটেও ভালো যাচ্ছে না’",
+   "title_bn": "বিশ্লেষণ: ইরান যুদ্ধে দিশা হারাচ্ছে যুক্তরাষ্ট্র",
+   "title_en": "Trump's Iran War Is Losing Its Way",
+   "source": "The American Spectator",
+   "url": "https://spectator.org/trumps-iran-war-is-losing-its-way/",
+   "bg_image": "assets/bg_iran_hormuz_war.jpg",
+   "quote_by": "বিশ্লেষণ: জেড ব্যাবিন"
+  },
+  {
+   "cat": "world",
+   "scene": "world",
+   "short_bn": "ভারতের খনি বিস্ফোরণে নিহত ৫০",
+   "title_bn": "পশ্চিমবঙ্গে কয়লাখনিতে বিস্ফোরণে মৃত্যু বেড়ে ৫০",
+   "title_en": "Indian mine blast death toll rises to 50 as rescue enters final phase",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase"
+  },
+  {
+   "cat": "bangladesh",
+   "scene": "abstract",
+   "short_bn": "এশিয়া-প্যাসিফিকে ১২ পুরস্কার",
+   "title_bn": "এশিয়া-প্যাসিফিক আইসিটি প্রতিযোগিতায় ১২টি পুরস্কার জিতল বাংলাদেশ",
+   "title_en": "Bangladesh wins 12 awards at Asia-Pacific ICT competition",
+   "source": "The Daily Star",
+   "url": "https://www.thedailystar.net/business/economy/news/bangladesh-wins-12-awards-asia-pacific-ict-competition-4364836"
+  },
+  {
+   "cat": "world",
+   "scene": "usa",
+   "short_bn": "চিপ রপ্তানিতে কড়াকড়ি আনছে মার্কিন সিনেট",
+   "title_bn": "উন্নত চিপ রপ্তানি নিয়ন্ত্রণে তিনটি বিল পাস করল মার্কিন সিনেট",
+   "title_en": "US Senate passes chip export controls amid Nvidia scandal",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal"
+  },
+  {
+   "cat": "bangladesh",
+   "scene": "abstract",
+   "short_bn": "২ কোটি ২৭ লাখ শিশু পাবে ভিটামিন ‘এ’",
+   "title_bn": "২৯ ডিসেম্বর ভিটামিন ‘এ’ প্লাস ক্যাম্পেইন, পাবে ২ কোটি ২৭ লাখের বেশি শিশু",
+   "title_en": "2nd round of Vitamin A campaign on Dec 29; govt targets over 2.27 crore children",
+   "source": "The Business Standard",
+   "url": "https://www.tbsnews.net/bangladesh/health/2nd-round-vitamin-campaign-dec-29-govt-targets-over-227-crore-children-1639066",
+   "bg_image": "assets/bg_bangladesh.jpg"
+  },
+  {
+   "cat": "world",
+   "scene": "world",
+   "short_bn": "ইকুয়েডরে বন্যায় নিহত ১৯",
+   "title_bn": "ইকুয়েডরে ভয়াবহ বন্যায় নিহত ১৯, দেশজুড়ে জরুরি অবস্থা",
+   "title_en": "Death toll rises to 19 in Ecuador floods linked to El Nino",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino"
+  },
+  {
+   "cat": "bangladesh",
+   "scene": "economy",
+   "short_bn": "খাদ্য ভবনের ছাদে বসছে সৌরবিদ্যুৎ",
+   "title_bn": "ঢাকার খাদ্য ভবনের ছাদে ১০০ কিলোওয়াট সৌরবিদ্যুৎ কেন্দ্র",
+   "title_en": "Deal signed to install solar power plant at Khadya Bhaban",
+   "source": "The Business Standard",
+   "url": "https://www.tbsnews.net/bangladesh/deal-signed-install-solar-power-plant-khadya-bhaban-1639076"
+  }
+ ]
+}
