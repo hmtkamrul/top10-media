@@ -1,0 +1,127 @@
+{
+ "date_bn": "২৪ ডিসেম্বর ২০২৬",
+ "edition": "evening",
+ "stories": [
+  {
+   "cat": "intl",
+   "scene": "world",
+   "mood": "tense",
+   "short_bn": "ফেব্রুয়ারিতেই গাজায় আন্তর্জাতিক বাহিনী",
+   "kicker_bn": "যুদ্ধবিরতির পর নিহত ১,৭০০-এর বেশি ফিলিস্তিনি",
+   "points_bn": [
+    "যুদ্ধবিরতির পর গাজায় অন্তত ১,৭০০ ফিলিস্তিনি নিহত",
+    "বোর্ড অব পিস: ২০২৭-এর ফেব্রুয়ারির মধ্যে মোতায়েন হবে আন্তর্জাতিক বাহিনী",
+    "মরক্কো, কসোভো ও আলবেনিয়ার সঙ্গে চুক্তির কথা বললেন কর্মকর্তা",
+    "পুনর্গঠনে আঞ্চলিক দেশগুলোর প্রতিশ্রুতি ১,০০০ কোটি ডলারের বেশি",
+    "হামাসের অভিযোগ, বোর্ড ইসরায়েলের অবস্থান নিচ্ছে"
+   ],
+   "title_bn": "আগামী ফেব্রুয়ারির মধ্যে গাজায় মোতায়েন হবে আন্তর্জাতিক বাহিনী: বোর্ড অব পিসের কর্মকর্তা",
+   "title_en": "International force to deploy to Gaza by February, Board of Peace official says",
+   "caption_bn": "যুক্তরাষ্ট্র-সমর্থিত বোর্ড অব পিসের জ্যেষ্ঠ উপদেষ্টা জশ গ্রুয়েনবাম আল জাজিরাকে বলেছেন, ২০২৭ সালের ফেব্রুয়ারির মধ্যে গাজায় আন্তর্জাতিক স্থিতিশীলতা বাহিনী মোতায়েন হওয়ার আশা আছে। তাঁর মতে, পুনর্গঠনের যেকোনো পথ শুরু ও শেষ হবে হামাসের নিরস্ত্রীকরণ ঘিরে। হামাস বলছে, বোর্ড ইসরায়েলের অবস্থান নিয়েছে। আল জাজিরার হিসাবে যুদ্ধবিরতির পর গাজায় অন্তত ১,৭০০ ফিলিস্তিনি নিহত হয়েছেন।",
+   "question_bn": "গাজায় এই আন্তর্জাতিক বাহিনী কি শান্তি আনতে পারবে বলে মনে করেন?",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official"
+  },
+  {
+   "cat": "econ",
+   "scene": "economy",
+   "short_bn": "ছয় মাস বাড়ল যুক্তরাষ্ট্র-চীন বাণিজ্য যুদ্ধবিরতি",
+   "title_bn": "যুক্তরাষ্ট্র-চীন বাণিজ্য যুদ্ধবিরতি আরও ছয় মাস বাড়ল, নতুন মেয়াদ ১০ জুলাই পর্যন্ত",
+   "title_en": "US, China to extend trade truce for six months despite chip tensions",
+   "source": "The Daily Star",
+   "url": "https://www.thedailystar.net/business/news/us-china-extend-trade-truce-six-months-despite-chip-tensions-4368381"
+  },
+  {
+   "cat": "intl",
+   "scene": "war",
+   "short_bn": "আফগানিস্তানে পাকিস্তানি হামলা, নিহত ১২",
+   "title_bn": "পাকিস্তানের বিমান হামলায় আফগানিস্তানে নিহত ১২, আহত ২০: তালিবান",
+   "title_en": "Pakistan launches deadly air raids on Afghanistan",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike"
+  },
+  {
+   "cat": "bd",
+   "scene": "bridge",
+   "short_bn": "রূপপুর আবার জাতীয় গ্রিডে",
+   "title_bn": "রূপপুর পারমাণবিক কেন্দ্র আবার জাতীয় গ্রিডে যুক্ত, ৩১ ডিসেম্বর পর্যন্ত ৩০০-৩৫০ মেগাওয়াট",
+   "title_en": "Rooppur NPP synchronised with national grid again, to run at 300-350MW until 31 December",
+   "source": "The Business Standard",
+   "url": "https://www.tbsnews.net/bangladesh/rooppur-npp-synchronised-national-grid-again-run-300-350mw-until-31-december-1641896"
+  },
+  {
+   "cat": "econ",
+   "scene": "economy",
+   "mood": "tense",
+   "short_bn": "বন্ধ চিলির বিশাল তামার খনি",
+   "kicker_bn": "২৫ নভেম্বর থেকে ১৯ ডিসেম্বর নদীতে বর্জ্য!",
+   "points_bn": [
+    "অ্যাংলো আমেরিকানের লস ব্রোঞ্চেস খনি বন্ধের নির্দেশ দিল চিলির নিয়ন্ত্রক সংস্থা",
+    "অন্তত ২৫ নভেম্বর থেকে ১৯ ডিসেম্বর মাপোচো নদীর শাখায় বর্জ্য গেছে",
+    "কোম্পানি ঘটনা জানায়নি চার দিন, ফৌজদারি অভিযোগ দায়ের",
+    "খনিটি ২০২৫ সালে ১ লাখ ৬৪ হাজার টনের বেশি তামা তুলেছে"
+   ],
+   "title_bn": "পরিবেশ দূষণের অভিযোগে চিলির বড় তামার খনি বন্ধের নির্দেশ",
+   "title_en": "Chile shuts down major copper mine amid environmental contamination crisis",
+   "caption_bn": "চিলির খনি নিয়ন্ত্রক সংস্থা অ্যাংলো আমেরিকানের লস ব্রোঞ্চেস তামার খনি বন্ধের নির্দেশ দিয়েছে। নিরাপদে চালানোর ব্যবস্থা না নেওয়া পর্যন্ত এটি বন্ধ থাকবে। কর্তৃপক্ষের তথ্যমতে, অন্তত ২৫ নভেম্বর থেকে ১৯ ডিসেম্বর পর্যন্ত মাপোচো নদীর একটি শাখায় বর্জ্য গেছে। বিদ্যুৎ বিভ্রাটের পর কোম্পানি চার দিন বিষয়টি জানায়নি বলে অভিযোগ। খনির দুই কর্মকর্তার নামে ফৌজদারি অভিযোগ হয়েছে।",
+   "question_bn": "খনি বা কারখানার দূষণ ঠেকাতে সবচেয়ে বেশি কী দরকার বলে মনে করেন?",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis"
+  },
+  {
+   "cat": "intl",
+   "scene": "world",
+   "short_bn": "কেনিয়া এখন ইবোলামুক্ত",
+   "title_bn": "৪২ দিনে নতুন রোগী না থাকায় কেনিয়াকে ইবোলামুক্ত ঘোষণা",
+   "title_en": "Kenya officially Ebola-free after 42 days with no new case",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry"
+  },
+  {
+   "cat": "sports",
+   "scene": "cricket",
+   "mood": "sports",
+   "short_bn": "৩ বলে ৩ ছক্কা, ১৯ বলে ফিফটি",
+   "kicker_bn": "ডি৩ ট্রফির উদ্বোধনী ম্যাচে ঝড় তুললেন জাওয়াদ আবরার",
+   "points_bn": [
+    "খালেদ আহমেদকে টানা ৩ ছক্কা হাঁকালেন জাওয়াদ আবরার",
+    "১৯ বলে ফিফটি, আউট হলেন ২৭ বলে ৬৩ করে",
+    "ম্যাচ ছিল এসিএমই বনাম সেভেন রিংস, মিরপুরে",
+    "শিক্ষার্থীদের বিনা মূল্যের টিকিটে মাঠে এল প্রচুর দর্শক"
+   ],
+   "title_bn": "বিসিবি ডি৩ ট্রফির উদ্বোধনী ম্যাচে ১৯ বলে ফিফটি করলেন জাওয়াদ আবরার",
+   "title_en": "D3 Trophy begins with crowds as Zawad Abrar hits 19-ball fifty",
+   "caption_bn": "মিরপুরের শেরেবাংলা জাতীয় ক্রিকেট স্টেডিয়ামে বুধবার শুরু হয়েছে প্রথমবারের মতো বিসিবি ডি৩ ট্রফি টি-টোয়েন্টি। উদ্বোধনী ম্যাচে এসিএমই ও সেভেন রিংসের লড়াইয়ে তরুণ জাওয়াদ আবরার জাতীয় দলের পেসার খালেদ আহমেদকে টানা তিন ছক্কা মারেন, ১৯ বলে ফিফটি করেন এবং ২৭ বলে ৬৩ রান করে আউট হন। শিক্ষার্থীদের জন্য বিনা মূল্যের টিকিট থাকায় প্রথম ম্যাচে দর্শকের ভিড় ছিল চোখে পড়ার মতো।",
+   "question_bn": "ডি৩ ট্রফির মতো টুর্নামেন্টে কি নতুন প্রতিভা উঠে আসবে বলে মনে করেন?",
+   "source": "The Daily Star",
+   "url": "https://www.thedailystar.net/sports/cricket/news/d3-begins-crowds-will-they-return-4367991"
+  },
+  {
+   "cat": "intl",
+   "scene": "world",
+   "short_bn": "পেরুতে ভূমিধসে নিহত ৩১",
+   "title_bn": "পেরুতে এল নিনোজনিত নতুন ভূমিধসে অন্তত ৩১ জন নিহত",
+   "title_en": "At least 31 dead in new Peru mudslide linked to El Nino",
+   "source": "The Daily Star",
+   "url": "https://www.thedailystar.net/news/world/news/least-31-dead-new-peru-mudslide-linked-el-nino-4367571"
+  },
+  {
+   "cat": "bd",
+   "scene": "economy",
+   "short_bn": "প্রথমবার ভুটানে যাচ্ছে বাংলাদেশি ডিম",
+   "title_bn": "প্রথমবারের মতো ভুটানে ডিম রপ্তানি করল বাংলাদেশ, প্রথম চালানে ৩ লাখ ১০ হাজার ডিম",
+   "title_en": "Bangladesh exports table eggs to Bhutan for first time",
+   "source": "Prothom Alo",
+   "url": "https://en.prothomalo.com/bangladesh/sx32xx75fx"
+  },
+  {
+   "cat": "bd",
+   "scene": "bridge",
+   "short_bn": "ঢাকা-চট্টগ্রাম এক্সপ্রেসওয়েতে ৬৫ কিমি উড়াল অংশ",
+   "title_bn": "ঢাকা-চট্টগ্রাম এক্সপ্রেসওয়েতে থাকছে ৬৫ কিলোমিটার উড়াল ও ১৬৮ কিলোমিটার সমতল অংশ",
+   "title_en": "Dhaka-Chattogram Expressway to have 65km elevated section, 168km at-grade section",
+   "source": "Prothom Alo",
+   "url": "https://en.prothomalo.com/bangladesh/5m3s7hserh"
+  }
+ ]
+}
