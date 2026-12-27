@@ -1,0 +1,114 @@
+{
+ "date_bn": "২৭ ডিসেম্বর ২০২৬",
+ "edition": "noon",
+ "stories": [
+  {
+   "cat": "intl",
+   "scene": "world",
+   "short_bn": "কঙ্গোয় ইবোলায় মৃত ৭ হাজার ছাড়াল",
+   "title_bn": "কঙ্গোয় ইবোলা প্রাদুর্ভাবে মৃতের সংখ্যা ৭ হাজার ছাড়িয়েছে, আক্রান্ত প্রায় ১৪ হাজার",
+   "title_en": "Congo says Ebola outbreak death toll tops 7,000",
+   "source": "bdnews24",
+   "url": "https://bdnews24.com/world/africa/3mbag44tgs",
+   "mood": "tense"
+  },
+  {
+   "cat": "intl",
+   "format": "video",
+   "scene": "war",
+   "mood": "tense",
+   "short_bn": "পোল্যান্ডে ঢুকল রুশ ড্রোন, বিধ্বস্ত",
+   "kicker_bn": "ন্যাটোভুক্ত দেশে ফের রুশ ড্রোন!",
+   "points_bn": [
+    "শনিবার সন্ধ্যায় রুশ ড্রোন ঢুকে পড়ে পোল্যান্ডের আকাশসীমায়",
+    "হ্রুবিয়েশুভ শহরের প্রায় ১২ কিমি দক্ষিণে ড্রোনটি বিধ্বস্ত হয়",
+    "পোল্যান্ডের পূর্বাঞ্চলে বিমান হামলার সতর্কতা জারি হয়, প্রায় এক ঘণ্টা পর প্রত্যাহার",
+    "প্রধানমন্ত্রী ডনাল্ড টাস্ক নিশ্চিত করেছেন, ড্রোনটি সম্ভবত রুশ",
+    "২৫ ডিসেম্বর বাল্টিক সাগরে রুশ নজরদারি বিমান ঠেকাতে পোলিশ যুদ্ধবিমান ওড়ে"
+   ],
+   "title_bn": "ইউক্রেনে রুশ হামলার মধ্যে পোল্যান্ডের আকাশসীমায় ঢুকে বিধ্বস্ত রুশ ড্রোন",
+   "title_en": "Russian drone violates Polish airspace before crashing, officials say",
+   "caption_bn": "ইউক্রেনজুড়ে রুশ হামলার রাতে একটি রুশ ড্রোন পোল্যান্ডের আকাশসীমায় ঢুকে পড়ে। পোলিশ অপারেশনাল কমান্ডের ভাষ্য, ইউক্রেনের বিমান প্রতিরক্ষার ইলেকট্রনিক যুদ্ধ-ব্যবস্থার কারণে ড্রোনটি পথ হারিয়ে থাকতে পারে। ড্রোনটি হ্রুবিয়েশুভ শহরের প্রায় ১২ কিলোমিটার দক্ষিণে বিধ্বস্ত হয়েছে বলে মনে হচ্ছে, খুঁজে বের করতে দল পাঠানো হয়েছে। প্রধানমন্ত্রী ডনাল্ড টাস্ক জানিয়েছেন, ড্রোনটি সম্ভবত রুশ। নভেম্বরেও তিনটি রুশ ক্ষেপণাস্ত্র পোল্যান্ডে আছড়ে পড়েছিল বলে প্রতিবেদনে উল্লেখ আছে।",
+   "question_bn": "ন্যাটোর সীমান্তে এমন ঘটনা বাড়লে কী হতে পারে বলে মনে করেন?",
+   "source": "The Kyiv Independent",
+   "url": "https://kyivindependent.com/russian-drone-violates-polish-airspace-officials-say/"
+  },
+  {
+   "cat": "intl",
+   "scene": "usa",
+   "short_bn": "কিউবার উপকূলে মার্কিন যুদ্ধজাহাজ",
+   "title_bn": "কিউবার উপকূলের কাছে মার্কিন যুদ্ধজাহাজ দেখা গেছে, হামলার আশঙ্কা বাড়ছে",
+   "title_en": "US warship spotted off Cuba as fears of military strike mount",
+   "source": "bdnews24",
+   "url": "https://bdnews24.com/world/americas/1ynxmds6n2",
+   "mood": "tense"
+  },
+  {
+   "cat": "intl",
+   "scene": "war",
+   "short_bn": "নতুন বছরের আগে ‘বড় হামলা’র হুঁশিয়ারি",
+   "title_bn": "নতুন বছরের যুদ্ধবিরতির আগে ইউক্রেনে রাশিয়া ‘বড় হামলা’র প্রস্তুতি নিচ্ছে, বললেন জেলেনস্কি",
+   "title_en": "Russia preparing 'massive' strikes on Ukraine ahead of New Year's ceasefire, Zelensky says",
+   "source": "The Kyiv Independent",
+   "url": "https://kyivindependent.com/russia-preparing-massive-strikes-on-ukraine-ahead-of-new-years-ceasefire-zelensky-says/",
+   "mood": "tense"
+  },
+  {
+   "cat": "bd",
+   "scene": "abstract",
+   "short_bn": "ফটোকফি বর্ষসেরা আলোকচিত্রী জুবায়ের",
+   "title_bn": "ঢাকার ছবির সিরিজে ১৫তম ‘ফটোকফি ফটোগ্রাফার অব দ্য ইয়ার’ জুবায়ের আহমেদ অর্ণব",
+   "title_en": "Jubair Ahmed Arnob wins 15th Photoffee Photographer of the Year award",
+   "source": "bdnews24",
+   "url": "https://bdnews24.com/bangladesh/oh31wrcia2",
+   "mood": "hopeful"
+  },
+  {
+   "cat": "intl",
+   "scene": "world",
+   "short_bn": "চীন সফরে মিয়ানমারের প্রেসিডেন্ট",
+   "title_bn": "শান্তি সম্মেলনের আগে চীন সফরে যাচ্ছেন মিয়ানমারের সামরিক-সমর্থিত প্রেসিডেন্ট মিন অং হ্লাইং",
+   "title_en": "Myanmar's military-backed leader to visit China ahead of peace conference",
+   "source": "bdnews24",
+   "url": "https://bdnews24.com/neighbours/gs62uc567y"
+  },
+  {
+   "cat": "intl",
+   "scene": "usa",
+   "short_bn": "ইউক্রেনকে প্যাট্রিয়ট দেওয়ার কথা ট্রাম্পের",
+   "title_bn": "ইউক্রেনের ‘ভীষণ দরকার’, তাই প্যাট্রিয়ট ক্ষেপণাস্ত্র দেওয়া হবে: ট্রাম্প",
+   "title_en": "Trump says Ukraine 'desperately' needs Patriot missiles",
+   "source": "The Kyiv Independent",
+   "url": "https://kyivindependent.com/trump-says-ukraine-desperately-needs-patriot-missiles-bloomberg-reports-gives-no-details-on-delivery/"
+  },
+  {
+   "cat": "bd",
+   "scene": "economy",
+   "short_bn": "২২ বছর পর ফিরছে অ্যামচ্যাম বিজনেস অ্যাওয়ার্ড",
+   "title_bn": "২২ বছর পর ফিরছে অ্যামচ্যাম বিজনেস অ্যাওয়ার্ড, মনোনয়ন শুরু",
+   "title_en": "AmCham Business Award returns after 22 years, nominations open",
+   "source": "bdnews24",
+   "url": "https://bdnews24.com/business/h0ejtl8ayx",
+   "mood": "hopeful"
+  },
+  {
+   "cat": "sports",
+   "scene": "football",
+   "short_bn": "জুয়ার স্পনসর নিষিদ্ধ হচ্ছে প্রিমিয়ার লিগে",
+   "title_bn": "অনুমোদনহীন জুয়া প্রতিষ্ঠানের স্পনসরশিপ নিষিদ্ধ হচ্ছে ইংলিশ প্রিমিয়ার লিগে",
+   "title_en": "Unlicensed gambling firms face Premier League sponsorship ban",
+   "source": "bdnews24",
+   "url": "https://bdnews24.com/sport/pruvzsod5b",
+   "mood": "sports"
+  },
+  {
+   "cat": "econ",
+   "scene": "economy",
+   "short_bn": "চীনে ল্যাব-ডায়মন্ডের জোয়ার, চাপে ডি বিয়ার্স",
+   "title_bn": "চীনে ল্যাবে তৈরি হীরার জোয়ার, চাহিদা কমায় চাপে বৈশ্বিক হীরাশিল্প",
+   "title_en": "China's lab-grown diamond boom, fading demand squeeze global industry",
+   "source": "bdnews24",
+   "url": "https://bdnews24.com/business/zwcbagabzi"
+  }
+ ]
+}
