@@ -1,0 +1,96 @@
+{
+ "date_bn": "২৮ ডিসেম্বর ২০২৬",
+ "edition": "evening",
+ "stories": [
+  {
+   "cat": "usa",
+   "scene": "world",
+   "short_bn": "চিপ বিলে সই করবেন না ট্রাম্প",
+   "title_bn": "চীনে এআই চিপ বিক্রি সীমিত করার বিলে সই না করেই আইন হতে দেবেন ট্রাম্প, তাইওয়ানকেও ‘চীনের অংশ’ বললেন",
+   "title_en": "Trump will not sign China AI chip bill but will let it become law",
+   "source": "The Daily Star",
+   "url": "https://www.thedailystar.net/news/world/news/trump-will-not-sign-china-ai-chip-bill-will-let-it-become-law-4371581"
+  },
+  {
+   "cat": "intl",
+   "scene": "war",
+   "short_bn": "প্রথমবার শুধু নিজেদের ক্ষেপণাস্ত্রে হামলা",
+   "title_bn": "প্রথমবার পুরোপুরি দেশি ক্ষেপণাস্ত্রে রাশিয়ার কারখানায় হামলা, জানালেন জেলেনস্কি",
+   "title_en": "Ukraine strikes Russian plant with exclusively domestically produced missiles for first time",
+   "source": "Kyiv Independent",
+   "url": "https://kyivindependent.com/ukrainian-fp-7-missile-reportedly-strikes-russian-electronics-manufacturing-plant-in-bryansk-oblast/"
+  },
+  {
+   "cat": "world",
+   "scene": "war",
+   "short_bn": "‘এই যুদ্ধ চলতে পারে না’",
+   "title_bn": "বিশ্লেষণ: ইরান যুদ্ধের মূল্য দিচ্ছে যুক্তরাষ্ট্র, লিখল ভার্জিনিয়ান-পাইলট",
+   "title_en": "Editorial: Trump's war with Iran poised to slog into the new year",
+   "source": "The Korea Times",
+   "url": "https://www.koreatimes.co.kr/opinion/20261224/trumps-war-with-iran-poised-to-slog-into-the-new-year"
+  },
+  {
+   "cat": "intl",
+   "scene": "world",
+   "short_bn": "সার্বিয়ায় ছাত্র-সমর্থিত সাইচিচের জয়",
+   "title_bn": "সার্বিয়ার প্রেসিডেন্ট নির্বাচনে ছাত্র আন্দোলনের সমর্থনপুষ্ট রাদোমির সাইচিচের বড় জয়ের পূর্বাভাস",
+   "title_en": "Serbia's student-backed Saicic projected to win presidential election",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election"
+  },
+  {
+   "cat": "bd",
+   "scene": "abstract",
+   "short_bn": "চাহিদার চেয়ে ৫৯১ কোটি ডিম বেশি",
+   "title_bn": "চাহিদার চেয়ে ৫৯১ কোটি ডিম বেশি উৎপাদন, ভুটানে গেছে প্রথম রপ্তানি চালান",
+   "title_en": "Dhaka to host international poultry show in March; egg surplus and first Bhutan consignment",
+   "source": "The Daily Star",
+   "url": "https://www.thedailystar.net/business/economy/news/dhaka-host-international-poultry-show-march-4371451"
+  },
+  {
+   "cat": "sports",
+   "scene": "football",
+   "short_bn": "পেদ্রোর হ্যাটট্রিকে চেলসির জয়",
+   "title_bn": "কভেন্ট্রিকে ৩-১ গোলে হারাল চেলসি, হ্যাটট্রিক করলেন জোয়াও পেদ্রো",
+   "title_en": "Joao Pedro hattrick inspires Chelsea's win over Coventry",
+   "source": "The Daily Star",
+   "url": "https://www.thedailystar.net/sports/football/news/joao-pedro-hattrick-inspires-chelseas-win-over-coventry-4371166"
+  },
+  {
+   "cat": "intl",
+   "scene": "abstract",
+   "short_bn": "আলঝেইমারের দেশি ওষুধ অনুমোদন কিউবায়",
+   "title_bn": "কিউবায় আলঝেইমারের নতুন দেশি ওষুধ নিউরালসিআইএমের অনুমোদন",
+   "title_en": "Cuba approves homegrown Alzheimer's drug",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/27/cuba-approves-homegrown-alzheimers-drug"
+  },
+  {
+   "cat": "bd",
+   "scene": "abstract",
+   "short_bn": "ঢাবিতে শুরু ১০ম নন-ফিকশন বইমেলা",
+   "title_bn": "ঢাকা বিশ্ববিদ্যালয়ে তিন দিনের ১০ম নন-ফিকশন বইমেলা শুরু",
+   "title_en": "Three-day non-fiction book fair begins at DU",
+   "source": "The Daily Star",
+   "url": "https://www.thedailystar.net/news/bangladesh/news/three-day-non-fiction-book-fair-begins-du-4371346"
+  },
+  {
+   "cat": "bd",
+   "scene": "abstract",
+   "short_bn": "গুলশান পার্কে খোলা আকাশের চিত্রপ্রদর্শনী",
+   "title_bn": "গুলশান পার্ক এখন খোলা আকাশের আর্ট গ্যালারি, ১৬ জনের কাজ নিয়ে মাসব্যাপী প্রদর্শনী",
+   "title_en": "Gulshan Park turns into open-air art gallery",
+   "source": "The Daily Star",
+   "url": "https://www.thedailystar.net/news/bangladesh/news/gulshan-park-turns-open-air-art-gallery-4370601"
+  },
+  {
+   "cat": "bd",
+   "scene": "bridge",
+   "short_bn": "গ্রামে স্বাস্থ্যসেবায় ৬০ হাজার কোটির প্রকল্প",
+   "title_bn": "প্রতিটি পরিবারে স্বাস্থ্যসেবা পৌঁছাতে গ্রামভিত্তিক পরিবার কল্যাণ কেন্দ্রের ৬০ হাজার কোটি টাকার প্রকল্প",
+   "title_en": "Govt to expand village-based family welfare centres",
+   "source": "The Daily Star",
+   "url": "https://www.thedailystar.net/news/bangladesh/news/govt-expand-village-based-family-welfare-centres-says-health-minister-4370641"
+  }
+ ]
+}

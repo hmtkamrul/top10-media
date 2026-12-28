@@ -48,6 +48,7 @@ r.SRC_BN.update({"Dawn": "ডন", "The Edge Malaysia": "দ্য এজ মা
 r.SRC_BN.update({"Africanews": "আফ্রিকানিউজ", "Ukrinform": "ইউক্রিনফর্ম", "Space.com": "স্পেস ডটকম"})
 r.SRC_BN.update({"Antara": "আন্তারা নিউজ", "VAVEL": "ভাভেল", "ABC News": "এবিসি নিউজ"})
 r.SRC_BN.update({"The Moscow Times": "দ্য মস্কো টাইমস"})
+r.SRC_BN.update({"The Korea Times": "দ্য কোরিয়া টাইমস"})
 r.SRC_BN.update({"Kyiv Post": "কিয়েভ পোস্ট", "The Local France": "দ্য লোকাল ফ্রান্স", "Malay Mail": "মালয় মেইল", "UBS": "ইউবিএস"})
 r.SRC_BN.update({"Daily Caller": "ডেইলি কলার"})
 r.SRC_BN.update({"Daily Amar Desh": "আমার দেশ", "Xinhua": "সিনহুয়া"})
