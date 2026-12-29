@@ -1,0 +1,132 @@
+{
+ "date_bn": "২৯ ডিসেম্বর ২০২৬",
+ "edition": "evening",
+ "stories": [
+  {
+   "cat": "intl",
+   "scene": "usa",
+   "short_bn": "ট্রাম্প: ‘তাইওয়ান চীনের অংশ’",
+   "title_bn": "চিপ বিল নিয়ে পোস্টে তাইওয়ানকে ‘চীনের অংশ’ বললেন ট্রাম্প, তাইপের আপত্তি",
+   "title_en": "Taiwan part of China: Trump",
+   "source": "The Daily Star",
+   "url": "https://www.thedailystar.net/news/world/news/taiwan-part-china-trump-4372101"
+  },
+  {
+   "cat": "world",
+   "format": "video",
+   "scene": "war",
+   "mood": "calm",
+   "bg_image": "assets/bg_iran_leaders.jpg",
+   "short_bn": "‘ইরানে স্পষ্টতই ব্যর্থ যুদ্ধ’",
+   "quote_by": "বিশ্লেষণ: স্টিফেন ক্রাউলি, রেসপনসিবল স্ট্যাটক্রাফট",
+   "points_bn": [
+    "খামেনেইকে হত্যার পরও ইরানে শাসন বদলের ‘কাছাকাছি কিছুও’ হয়নি",
+    "গবেষণা: বিপ্লবজাত শাসন অন্যদের চেয়ে গড়ে প্রায় ২১ বছর বেশি টেকে",
+    "এফটির বরাতে: কুর্দিদের অস্ত্র দেওয়ার ইসরায়েলি ছকে ট্রাম্প আকাশ-সহায়তা দেননি",
+    "লেখকের মতে, ইরানের এই শিক্ষা কিউবার ক্ষেত্রেও খাটে"
+   ],
+   "title_bn": "বিশ্লেষণ: ইরানে ‘স্পষ্টতই ব্যর্থ যুদ্ধ’ থেকে শিক্ষা নেয়নি ওয়াশিংটন, লিখলেন স্টিফেন ক্রাউলি",
+   "title_en": "Opinion: Trump will fail in Cuba for the same reason he failed in Iran",
+   "caption_bn": "মতামত: অবারলিন কলেজের রাজনীতির অধ্যাপক স্টিফেন ক্রাউলি রেসপনসিবল স্ট্যাটক্রাফটে লিখেছেন, বিপ্লবজাত শাসনব্যবস্থা নেতাকে সরিয়ে দিলেও সহজে ভাঙে না। তাঁর ভাষ্য, সর্বোচ্চ নেতা আলী খামেনেইকে হত্যার পরও ইরানে শাসন বদলের ‘কাছাকাছি কিছুও’ ঘটেনি। তিনি লেভিটস্কি ও ওয়ের গবেষণার উদাহরণ টানেন, যেখানে বিপ্লবজাত শাসন গড়ে প্রায় ২১ বছর বেশি টেকে। ফাইন্যান্সিয়াল টাইমসের বরাতে তিনি লিখেছেন, ইরানি কুর্দিদের অস্ত্র দিয়ে ঢোকানোর ইসরায়েলি পরিকল্পনায় ট্রাম্প আকাশ-সহায়তা দিতে রাজি হননি। ক্রাউলি ইরানের যুদ্ধকে ‘স্পষ্টতই ব্যর্থ’ বলেছেন। এটি লেখকের নিজস্ব মত, আমাদের মূল্যায়ন নয়।",
+   "question_bn": "ইরান যুদ্ধের শেষ কীভাবে হবে বলে মনে করেন?",
+   "source": "Responsible Statecraft",
+   "url": "https://responsiblestatecraft.org/cuba-attack-trump/"
+  },
+  {
+   "cat": "bd",
+   "format": "video",
+   "scene": "bridge",
+   "mood": "hopeful",
+   "bg_image": "assets/bg_bangladesh.jpg",
+   "short_bn": "গ্রিডে ৩৬২ মেগাওয়াট, রূপপুর পেল পরীক্ষামূলক লাইসেন্স",
+   "kicker_bn": "পরীক্ষামূলক পরিচালনা চলবে প্রায় ১০ মাস",
+   "points_bn": [
+    "২৪ থেকে ৩১ ডিসেম্বর তৃতীয় দফার গ্রিড-পরীক্ষা চলছে",
+    "১১ অক্টোবর ইউনিটটি প্রথম ক্রিটিক্যালিটি অর্জন করে",
+    "১৭ নভেম্বর প্রথম দফায় গ্রিডে গেছে প্রায় ৩৫০ মেগাওয়াট",
+    "বাণিজ্যিক উৎপাদন সব পরীক্ষা ও চূড়ান্ত অনুমোদনের পর"
+   ],
+   "title_bn": "রূপপুর পারমাণবিক কেন্দ্রের প্রথম ইউনিট পেল পরীক্ষামূলক পরিচালনার লাইসেন্স",
+   "title_en": "Rooppur Unit 1 gets trial run licence",
+   "caption_bn": "রূপপুর পারমাণবিক বিদ্যুৎ কেন্দ্রের প্রথম ইউনিট বাংলাদেশ পরমাণু শক্তি নিয়ন্ত্রণ কর্তৃপক্ষ (বায়েরা) থেকে পরীক্ষামূলক পরিচালনার লাইসেন্স পেয়েছে। প্রকল্প পরিচালকের বিবৃতি অনুযায়ী ১১ অক্টোবর ইউনিটটি প্রথম ক্রিটিক্যালিটি অর্জন করে। এখন পর্যন্ত তিনবার গ্রিডে বিদ্যুৎ সরবরাহের পরীক্ষা হয়েছে: ১৭ নভেম্বর প্রায় ৩৫০ মেগাওয়াট, ২৩ নভেম্বর প্রায় ৩২০ মেগাওয়াট (প্রায় ৩০ ঘণ্টা) এবং ২৪ ডিসেম্বর থেকে ৩৬২ মেগাওয়াট, যা ৩১ ডিসেম্বর পর্যন্ত চলবে। রুশ ঠিকাদারের সঙ্গে চুক্তি অনুযায়ী পরীক্ষামূলক পরিচালনা চলবে প্রায় ১০ মাস। সব পরীক্ষা ও বায়েরার চূড়ান্ত অনুমোদনের পরই বাণিজ্যিক উৎপাদন শুরু হবে।",
+   "question_bn": "রূপপুরের বিদ্যুৎ কবে নাগাদ বাণিজ্যিকভাবে পাবো বলে মনে করেন?",
+   "source": "The Daily Star",
+   "url": "https://www.thedailystar.net/news/bangladesh/news/rooppur-unit-1-gets-trial-run-licence-4371526"
+  },
+  {
+   "cat": "intl",
+   "scene": "world",
+   "short_bn": "ইসরায়েলে সহিংসতা দমনে টাস্কফোর্স",
+   "title_bn": "নেতানিয়াহুর ডাকা বিক্ষোভে ৩১ পুলিশ আহত, ১০০ গ্রেপ্তার; সহিংসতা ঠেকাতে টাস্কফোর্স গঠন করলেন প্রধানমন্ত্রী আইজেনকট",
+   "title_en": "Israeli PM creates task force to tackle violence",
+   "source": "The Daily Star",
+   "url": "https://www.thedailystar.net/news/world/middle-east/news/israeli-pm-creates-task-force-tackle-violence-4372176"
+  },
+  {
+   "cat": "intl",
+   "format": "video",
+   "scene": "world",
+   "mood": "calm",
+   "bg_image": "assets/bg_putin_1.jpg",
+   "short_bn": "রুশ গ্যাস নিষেধের আগে পুতিনের সঙ্গে ফিৎসো",
+   "kicker_bn": "ইইউর নিষেধাজ্ঞা কার্যকর ১ জানুয়ারি",
+   "points_bn": [
+    "পুতিনের সঙ্গে বৈঠকে ফিৎসো: ‘এ সিদ্ধান্ত আমরা অনুমোদন করিনি’",
+    "১ জানুয়ারি থেকে ইইউতে রুশ এলএনজির সমুদ্রপথ আমদানি বন্ধ",
+    "স্লোভাকিয়া ও হাঙ্গেরি ব্লকে মস্কোর শেষ দুই ক্রেতা",
+    "২০২২-এর হামলার পর এটি ফিৎসোর চতুর্থ মস্কো সফর"
+   ],
+   "title_bn": "রুশ গ্যাস নিষেধের আগে মস্কোয় পুতিনের সঙ্গে স্লোভাক প্রধানমন্ত্রী ফিৎসোর বৈঠক",
+   "title_en": "Slovak PM Fico meets Putin in Moscow, criticizes EU plans to ban Russian gas",
+   "caption_bn": "স্লোভাকিয়ার প্রধানমন্ত্রী রবার্ট ফিৎসো ২৮ ডিসেম্বর মস্কোয় প্রেসিডেন্ট ভ্লাদিমির পুতিনের সঙ্গে বৈঠক করেছেন। ২০২২ সালে ইউক্রেনে হামলার পর এটি তাঁর চতুর্থ মস্কো সফর। ইউরোপীয় ইউনিয়ন ১ জানুয়ারি ২০২৭ থেকে রাশিয়ার তরলীকৃত প্রাকৃতিক গ্যাসের (এলএনজি) সমুদ্রপথে আমদানি নিষিদ্ধ করতে যাচ্ছে। ফিৎসো বলেছেন, এই সিদ্ধান্ত তাঁরা অনুমোদন করেননি এবং তা সঠিক মনে করেন না। স্লোভাকিয়া ও হাঙ্গেরি নিষেধাজ্ঞা বাতিলে ইইউ আদালতে মামলা করেছে। স্লোভাক বিরোধী নেতা মিখাল শিমেচকার বক্তব্য, সফরের অনুমোদন সংসদ দেয়নি।",
+   "question_bn": "রুশ গ্যাস বন্ধের ইইউ সিদ্ধান্ত কি সঠিক বলে মনে করেন?",
+   "source": "The Kyiv Independent",
+   "url": "https://kyivindependent.com/slovak-pm-fico-meets-putin-in-moscow-criticizes-eu-plans-to-ban-russian-gas/"
+  },
+  {
+   "cat": "bd",
+   "scene": "cricket",
+   "short_bn": "ডি৩ ট্রফিতে শেষ ওভারে জয় ওয়ালটনের",
+   "title_bn": "শেষ ১৫ বলে ৩৪ রান তুলে এসিএমইকে ৩ উইকেটে হারাল ওয়ালটন, নাসুম–মেহেরবের অপরাজিত ৩৪",
+   "title_en": "Nasum, Meherob pull off stunning heist to hand Walton first win",
+   "source": "The Daily Star",
+   "url": "https://www.thedailystar.net/sports/cricket/news/nasum-meherob-pull-stunning-heist-hand-walton-first-win-4371821"
+  },
+  {
+   "cat": "intl",
+   "scene": "abstract",
+   "short_bn": "সুদান সীমান্তে লড়াই, পালাল হাজারো মানুষ",
+   "title_bn": "সুদান–ইথিওপিয়া সীমান্তে লড়াইয়ে দুই দিনে আরও ৩ হাজার ৫৫০ জন বাস্তুচ্যুত, ইথিওপিয়াকে ‘আগ্রাসী রাষ্ট্র’ বলল সুদান",
+   "title_en": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise"
+  },
+  {
+   "cat": "bd",
+   "scene": "economy",
+   "short_bn": "রিহ্যাব মেলায় কয়েক বছরের সর্বোচ্চ ভিড়",
+   "title_bn": "২৮তম রিহ্যাব মেলা শেষ, কয়েক বছরের মধ্যে সবচেয়ে বেশি দর্শনার্থী; আবাসন খাতে আশার আলো",
+   "title_en": "REHAB fair ends on a high, rekindles hope for slowing housing market",
+   "source": "The Business Standard",
+   "url": "https://www.tbsnews.net/bangladesh/rehab-fair-ends-high-rekindles-hope-slowing-housing-market-1645641"
+  },
+  {
+   "cat": "intl",
+   "scene": "war",
+   "short_bn": "৭০০ ইউক্রেনীয় বন্দির ঘরে ফেরা ৩০ ডিসেম্বর",
+   "title_bn": "বন্দিবিনিময়ে ৩০ ডিসেম্বর রাশিয়ার কারাগার থেকে ফিরছেন ৭০০ ইউক্রেনীয়",
+   "title_en": "700 Ukrainian POWs to return home in Dec. 30 exchange",
+   "source": "The Kyiv Independent",
+   "url": "https://kyivindependent.com/700-ukrainian-pows-to-return-home-in-dec-30-exchange-top-negotiator-says/"
+  },
+  {
+   "cat": "sports",
+   "scene": "cricket",
+   "short_bn": "জাতীয় ক্রীড়া পুরস্কার পেলেন ইস্পাহানি",
+   "title_bn": "ক্রিকেট ক্রীড়া সংগঠক বিভাগে ২০২২ সালের জাতীয় ক্রীড়া পুরস্কার পেলেন সালমান ইস্পাহানি",
+   "title_en": "Salman Ispahani receives National Sports Award 2022",
+   "source": "The Daily Star",
+   "url": "https://www.thedailystar.net/news/bangladesh/news/salman-ispahani-receives-national-sports-award-2022-4371381"
+  }
+ ]
+}
