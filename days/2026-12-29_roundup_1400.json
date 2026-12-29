@@ -1,0 +1,96 @@
+{
+ "date_bn": "২৯ ডিসেম্বর ২০২৬",
+ "edition": "noon",
+ "stories": [
+  {
+   "cat": "intl",
+   "scene": "war",
+   "short_bn": "কিউবায় মার্কিন বোমা হামলা",
+   "title_bn": "কিউবায় মার্কিন বিমান হামলা: ট্রাম্পের হুঁশিয়ারি ‘আমরা শেষ করিনি’, হাভানার জবাব ‘আত্মসমর্পণ নয়’",
+   "title_en": "US strikes Cuba: Trump says 'we're not finished'",
+   "source": "The Daily Star",
+   "url": "https://www.thedailystar.net/news/world/news/cuban-leaders-vow-no-surrender-after-us-bombing-4372441"
+  },
+  {
+   "cat": "intl",
+   "scene": "war",
+   "short_bn": "গাজায় মৃত ৭৫ হাজার",
+   "title_bn": "গাজা যুদ্ধে নিহতের সংখ্যা ৭৫ হাজারে পৌঁছেছে, জানাল স্বাস্থ্য মন্ত্রণালয়",
+   "title_en": "Gaza war death toll reaches 75,000: health ministry",
+   "source": "The Daily Star",
+   "url": "https://www.thedailystar.net/news/world/news/gaza-war-death-toll-reaches-75000-health-ministry-4372426"
+  },
+  {
+   "cat": "bd",
+   "scene": "economy",
+   "short_bn": "৩০ মাস পর দুই আইপিওর অনুমোদন",
+   "title_bn": "৩০ মাসের খরা কাটিয়ে দুটি আইপিওর অনুমোদন দিল বিএসইসি, মোট ৪৩৪ কোটি ৬৫ লাখ টাকা",
+   "title_en": "Regulator clears 2 IPOs, ending 30-month drought",
+   "source": "The Daily Star",
+   "url": "https://www.thedailystar.net/business/economy/news/regulator-clears-2-ipos-ending-30-month-drought-4372306"
+  },
+  {
+   "cat": "intl",
+   "scene": "world",
+   "short_bn": "রুশ ক্ষেপণাস্ত্র ফিনল্যান্ডে",
+   "title_bn": "ফিনল্যান্ডের আকাশসীমায় রুশ ক্ষেপণাস্ত্র ঢোকার কথা ফোনালাপে স্বীকার করলেন পুতিন, বললেন ত্রুটির কারণে",
+   "title_en": "Putin tells Finnish president Russian missile entered its airspace by mistake",
+   "source": "Kyiv Independent",
+   "url": "https://kyivindependent.com/putin-tells-finnish-president-russian-missile-entered-its-airspace-by-mistake/"
+  },
+  {
+   "cat": "intl",
+   "scene": "war",
+   "short_bn": "হরমুজে মাইনে ৩ ট্যাংকারে আগুন",
+   "title_bn": "হরমুজ প্রণালীর কাছে নৌ-মাইনে লেগে তিনটি ট্যাংকারে আগুন, দাবি ইরানি নৌবাহিনীর",
+   "title_en": "3 tankers ablaze after hitting Hormuz mines",
+   "source": "The Daily Star",
+   "url": "https://www.thedailystar.net/news/world/middle-east/news/3-tankers-ablaze-after-hitting-hormuz-mines-4372206"
+  },
+  {
+   "cat": "bd",
+   "scene": "abstract",
+   "short_bn": "চরে ভাসমান হাসপাতাল",
+   "title_bn": "উত্তরের দুর্গম চর এলাকায় ভাসমান হাসপাতাল ‘সিটি ব্যাংক ফ্রেন্ডশিপ হাসপাতাল’, দুই বছরে সেবা পাবেন ৫০ লাখের বেশি মানুষ",
+   "title_en": "City Bank, Friendship partner to bring healthcare to remote char communities",
+   "source": "The Daily Star",
+   "url": "https://www.thedailystar.net/business/organisation-news/news/city-bank-friendship-partner-bring-healthcare-remote-char-communities-4372366"
+  },
+  {
+   "cat": "intl",
+   "scene": "world",
+   "short_bn": "জার্মানিতে ভবন ধস, নিহত ২+",
+   "title_bn": "জার্মানির লেভারকুজেনে চারতলা আবাসিক ভবন ধসে অন্তত দুজন নিহত, নিখোঁজ কয়েকজন",
+   "title_en": "At least two dead, several missing in western Germany building collapse",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse"
+  },
+  {
+   "cat": "sports",
+   "scene": "football",
+   "short_bn": "আর্সেনালকে আটকে দিল প্যালেস",
+   "title_bn": "শেষ দিকে ডিসাজির গোলে ক্রিস্টাল প্যালেসের সঙ্গে ১-১ ড্র আর্সেনালের, শীর্ষে এখন ৪ পয়েন্ট এগিয়ে",
+   "title_en": "Arteta fumes as Disasi's late equaliser denies Arsenal victory at Palace",
+   "source": "The Daily Star",
+   "url": "https://www.thedailystar.net/sports/football/news/arteta-fumes-disasis-late-equaliser-denies-arsenal-victory-palace-4371611"
+  },
+  {
+   "cat": "bd",
+   "scene": "economy",
+   "short_bn": "এক বছরে ১৬% বাড়ল ডিএসইএক্স",
+   "title_bn": "এক বছরে প্রায় ১৬ শতাংশ বেড়ে ৫ হাজার ৬৩৩-এ ডিএসইএক্স, দৈনিক গড় লেনদেন ছাড়াল ১ হাজার কোটি টাকা",
+   "title_en": "Year of repair begins to show results in stock market",
+   "source": "The Daily Star",
+   "url": "https://www.thedailystar.net/business/economy/news/year-repair-begins-show-results-stock-market-4372281"
+  },
+  {
+   "cat": "intl",
+   "scene": "abstract",
+   "short_bn": "এআইকে ব্যাংকের পাসওয়ার্ড নয়",
+   "title_bn": "এআই এজেন্টকে ব্যাংকের লগইন তথ্য দিতে নিষেধ করল যুক্তরাজ্যের আর্থিক নিয়ন্ত্রক সংস্থা",
+   "title_en": "UK watchdog warns consumers against sharing bank logins with AI agents",
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents"
+  }
+ ]
+}
